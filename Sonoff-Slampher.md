@@ -55,8 +55,7 @@ By default, it runs Sonoff proprietary firmware.
 
 4. Solder a wire on each of the four pads.
 5. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
-6. Connect the following USB-to-serial adapter wires to their corresponding wires soldered on the board: RX, TX, GND and
-VCC.
+6. Connect the following USB-to-serial adapter wires to their corresponding wires soldered on the board: RX, TX, GND and VCC.
 7. Ensure device will boot into flash mode by pressing and holding the button on the device.
 8. Plug the USB-to-serial adapter into your laptop, effectively powering the ESP chip on the board.
 9. You can now release the button.
@@ -66,5 +65,4 @@ VCC.
 
 ## Next Steps
 
-You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to
-connect the device to Wi-Fi and add it to your qToggle system.
+You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to connect the device to Wi-Fi and add it to your qToggle system.
