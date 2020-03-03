@@ -13,8 +13,7 @@
 
 #### Description
 
-[Blitzwolf SS1](https://www.blitzwolf.com/3680W-EU-Wifi-Smart-In-wall-Socket-p-354.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070)
-is a smart switch controller.
+[Blitzwolf SS1](https://www.blitzwolf.com/3680W-EU-Wifi-Smart-In-wall-Socket-p-354.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070) is a smart switch controller.
 
 By default, it runs Tuya proprietary firmware.
 
@@ -39,5 +38,4 @@ Follow the [[Tuya Convert OS|Tuya-Convert-OS]] procedure.
 
 ## Next Steps
 
-You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to
-connect the device to Wi-Fi and add it to your qToggle system.
+You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to connect the device to Wi-Fi and add it to your qToggle system.
