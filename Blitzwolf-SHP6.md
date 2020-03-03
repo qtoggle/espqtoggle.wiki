@@ -13,8 +13,7 @@
 
 #### Description
 
-[Blitzwolf SHP6](https://www.blitzwolf.com/BlitzWolf-BW-SHP6-2300W-WIFI-Smart-Socket-EU-Plug-Works-with-Alexa-Remote-Control-Time-Switch-Electricity-Monitoring-p-300.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070)
-is a smart plug, featuring:
+[Blitzwolf SHP6](https://www.blitzwolf.com/BlitzWolf-BW-SHP6-2300W-WIFI-Smart-Socket-EU-Plug-Works-with-Alexa-Remote-Control-Time-Switch-Electricity-Monitoring-p-300.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070) is a smart plug, featuring:
 
  * one remotely controllable socket
  * power metering
@@ -43,5 +42,4 @@ Follow the [[Tuya Convert OS|Tuya-Convert-OS]] procedure.
 
 ## Next Steps
 
-You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to
-connect the device to Wi-Fi and add it to your qToggle system.
+You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to connect the device to Wi-Fi and add it to your qToggle system.
