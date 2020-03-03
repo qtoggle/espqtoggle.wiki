@@ -14,8 +14,7 @@
 
 #### Description
 
-[Blitzwolf SS3](https://www.blitzwolf.com/WIFI-Touch-Remote-Wall-Smart-Switch-p-406.html)
-is a smart touch lightswitch.
+[Blitzwolf SS3](https://www.blitzwolf.com/WIFI-Touch-Remote-Wall-Smart-Switch-p-406.html) is a smart touch lightswitch.
 
 By default, it runs Tuya proprietary firmware.
 
@@ -50,5 +49,4 @@ Follow the [[Tuya Convert OS|Tuya-Convert-OS]] procedure.
 
 ## Next Steps
 
-You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to
-connect the device to Wi-Fi and add it to your qToggle system.
+You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to connect the device to Wi-Fi and add it to your qToggle system.
