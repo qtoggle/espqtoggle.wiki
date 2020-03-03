@@ -16,8 +16,7 @@
 
 #### Description
 
-[Sonoff 4CH](https://www.itead.cc/sonoff-4ch.html) and [Sonoff 4CH Pro](https://www.itead.cc/sonoff-4ch-pro.html) are
-4-channel Wi-Fi smart relay boards.
+[Sonoff 4CH](https://www.itead.cc/sonoff-4ch.html) and [Sonoff 4CH Pro](https://www.itead.cc/sonoff-4ch-pro.html) are 4-channel Wi-Fi smart relay boards.
 
 By default, they run Sonoff proprietary firmware.
 
@@ -68,14 +67,12 @@ By default, they run Sonoff proprietary firmware.
 
     !!! photo !!!
 
-3. Take out the board and identify the RX, TX, GND and VCC connectors. For the "Pro" model, also identify the
-GPIO0 pad:
+3. Take out the board and identify the RX, TX, GND and VCC connectors. For the "Pro" model, also identify the GPIO0 pad:
     
     !!! photo !!!
 
 4. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
-5. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and
-VCC.
+5. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC.
 6. Ensure device will boot into flash mode by:
     
     * 4CH model: pressing and holding L1 button
@@ -89,5 +86,4 @@ VCC.
 
 ## Next Steps
 
-You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to
-connect the device to Wi-Fi and add it to your qToggle system.
+You can now power your device by connecting it to mains. Follow the [[initial setup|Initial-Setup]] instructions to connect the device to Wi-Fi and add it to your qToggle system.
