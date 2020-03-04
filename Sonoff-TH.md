@@ -57,7 +57,7 @@ By default, it runs Sonoff proprietary firmware.
 
 3. Take out the board and identify the RX, TX, GND and VCC pads:
     
-    !!! photo !!!
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-th-board.jpg)
 
 4. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
 5. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC.
