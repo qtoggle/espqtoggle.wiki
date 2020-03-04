@@ -17,6 +17,11 @@
 
 [Sonoff TH](https://www.itead.cc/sonoff-th.html) is a relay board equipped with temperature and humidity sensor.
 
+Sonoff TH can be paired with the following sensor models:
+ * AMS2302 (also known as DHT22), provides temperature and humidity
+ * DS18B20 (also known as Dallas 1-wire sensor) provides temperature
+ * Si7021 provides temperature and humidity
+
 By default, it runs Sonoff proprietary firmware.
 
 #### Ports
