@@ -53,7 +53,7 @@ By default, it runs Sonoff proprietary firmware.
 1. :warning: **Do not power the device from mains! Do not connect it to AC at all during this procedure!**
 2. Open the device by unscrewing the screws:
 
-    !!! photo !!!
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-th-disassemble.jpg)
 
 3. Take out the board and identify the RX, TX, GND and VCC pads:
     
