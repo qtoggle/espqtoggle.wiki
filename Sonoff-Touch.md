@@ -70,13 +70,13 @@ There appears to be a large number of Sonoff Touch models with inconsistent nami
 1. :warning: **Do not power the device from mains! Do not connect it to AC at all during this procedure!**
 2. Open the device using the flat screwdriver:
 
-    !!! photo !!!
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-touch-disassemble.jpg)
 
 3. Take out the board and identify the RX, TX, GND and VCC connectors. The actual placement of the connectors will depend on the device model. The bad news is that, for some models (mostly UK and EU ones), you'll also have to identify a connection to GPIO0 on the board. The good news is that no soldering is needed.
  
     Here are some pictures indicating the position of the 5 connectors above, on some models:
     
-    !!! photo !!!
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-touch-boards.jpg)
 
 4. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
 5. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC.
