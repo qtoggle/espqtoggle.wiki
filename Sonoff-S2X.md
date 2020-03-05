@@ -56,11 +56,11 @@ There aren't any significant technical differences between the two models.
 1. :warning: **Do not power the device from mains! Do not connect it to AC at all during this procedure!**
 2. Open the device by unscrewing the screws on the back of the device:
 
-    !!! photo !!!
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-s2x-disassemble.jpg)
 
 3. Take out the board and identify the RX, TX, GND and VCC pads:
     
-    !!! photo !!!
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-s2x-board.jpg)
 
 4. Solder a wire on each of the four pads.
 5. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
