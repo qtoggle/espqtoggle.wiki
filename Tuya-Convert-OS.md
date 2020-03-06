@@ -86,4 +86,4 @@ In case the conversion or the flashing process fails, here are a few ideas:
  * Connect a secondary USB Wi-Fi adapter to your Raspberry Pi and reboot it. This will ensure another client is connected to the temporary access point, facilitating packet broadcasting in some cases.
  * Repeat the procedure a couple of times, as it may not succeed the first time.
 
-If the device simply cannot be converted, your only choice is to disassemble it, connect a [[a USB-to-serial adapter|USB-To-Serial-Adapter]] and follow the [[flashing|Flashing]] procedure to install the firmware file.
+If the device simply cannot be converted, your only choice is to disassemble it, connect a a [[USB-to-serial adapter|USB-To-Serial-Adapter]] and follow the [[flashing|Flashing]] procedure to install the firmware file.
