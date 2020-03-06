@@ -40,7 +40,7 @@ For flashing purposes, we are looking to boot the ESP into *bootloader mode*.
 
 ESP chips have a pin called `GPIO0` (or simply `IO0`) that controls the boot mode. It is by default "pulled high" (that is, connected to VCC through a pull-up resistor) and will determine a normal execution boot.
 
-To boot the ESP chip into bootloader mode, `GPIO0` must be "pulled low" (that is, connected to GND), when powered up. Some devices have a button that does that when pressed. For other devices, you'll need to identify the `GPIO0` pin on the board and temporarily connect secondary GND wire to it while booting.
+To boot the ESP chip into bootloader mode, `GPIO0` must be "pulled low" (that is, connected to GND), when powered up. Some devices have a button that does that when pressed. For other devices, you'll need to identify the `GPIO0` pin on the board and temporarily connect a secondary GND wire to it while booting.
 
 If you want to know more about boot modes, see [ESP8266 Boot Mode Selection](https://github.com/espressif/esptool/wiki/ESP8266-Boot-Mode-Selection).
 
