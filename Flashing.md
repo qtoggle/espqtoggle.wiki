@@ -147,7 +147,7 @@ The boot sequence contains the following line (or similar) indicating the boot m
 
 The first value of the boot mode pair will be `1` when device boots in bootloader mode and should be `3` when it boots in normal execution mode.
 
-In normal execution mode, the boot will carry on indicating the flash parameters and user program number, e.g.:
+In normal execution mode, the boot log will continue by indicating the flash parameters and user program number, e.g.:
 
     2nd boot version : 1.7
       SPI Speed      : 40 MHz 
