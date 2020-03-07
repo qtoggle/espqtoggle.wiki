@@ -76,18 +76,41 @@ When performing the flashing [procedure](#procedure), configure it as follows:
  * set the flash mode to the one indicated under *Flash Parameters* in the dedicated device wiki page
  * tell it not to erase the flash
 
-
 #### esptool
 
-!!! TODO !!!
+[esptool](https://github.com/espressif/esptool) is the official flashing tool maintained by Espressif, the ESP chip maker. The good news is that it works on all platforms. The bad news is that it is a command-line tool that you may not be comfortable with.
+
+On Windows, you'll need to install Python first. Download the installer from the [downloads](https://www.python.org/downloads/windows/) page (choose the "executable installer", latest version). When installing, make sure you enable the add Python to path option. On Linux and macOS you most likely already have Python installed.
+
+Open a terminal (in Windows, a command prompt) and install `esptool` using the following command:
+
+    pip install esptool
+
+You should now be able to run the `esptool.py` command in the very same terminal. To start flashing, use the following command:
+
+    esptool.py -p <serial_port> -b <baud> write_flash -ff <freq> -fm <mode> -fs 1MB 0 <firmware.bin>
+
+Replace arguments as follows:
+
+ * `<serial_port>` with the actual serial port (usually `/dev/ttyUSB0` on Linux, `COM1`..`COM9` on Windows)
+ * `<baud>` with the desired baud rate (`460800` if in doubt)
+ * `<freq>` with flash frequency indicated in your device's wiki page (normally `40m`)
+ * `<mode>` with flash frequency indicated in your device's wiki page (`dio`, `dout`, `qio`  or `qout`)
+ * `<firmware.bin>` with the full path to where you downloaded the firmware file
+
+The flashing process should take between 30 seconds and two minutes, depending on selected baud rate. If the output keeps showing "Connecting..." for more than 1-2 seconds, esptool is not able to perform the flashing. In that case, see [Troubleshooting](#troubleshooting) below.
 
 
 ## Procedure
 
 1. :warning: **Do not power the device from mains while flashing! Do not connect it to AC at all during this procedure!**
 2. Go to the [latest release](https://github.com/qtoggle/espqtoggle/releases/latest) page and download the `firmware.bin` file corresponding to your device. **Make sure you choose the correct firmware**. Flashing the wrong firmware may brick your device!
-
-!!! TODO !!!
+3. In the wiki page dedicated to your device, make note of the *Flash Parameters* (flash mode and frequency). You'll need to supply them to the flashing tool.
+4. Ensure the [[USB-to-serial adapter|USB-To-Serial-Adapter]] is properly connected.
+5. Ensure your device is booted in *bootloader mode* (the device wiki page will tell you how to do it).
+6. Pass the required parameters to the flashing tool. Parameters include serial port, baud rate, full path to firmware file, flash mode and optionally flash frequency.
+7. Start the flashing process using your flashing tool.
+8. After the process has successfuly completed, you can disconnect the USB-to-serial adapter from the device.
 
 
 ## Troubleshooting
@@ -98,12 +121,7 @@ If the flashing operation fails, here are some ideas:
 
  * Try swapping the RX and TX connectors.
  * Reduce the baud rate; 115200 is a safe value.
- * Ensure the device has been booted in bootloader mode. A [serial terminal](#serial-terminal) should display:
- 
-         ets Jan  8 2013,rst cause: 1, boot mode:(1,6)
-
-    The first value of the boot mode pair will be `1` when device boots in bootloader mode.
-
+ * Ensure the device has been booted in bootloader mode. Use a [serial terminal](#serial-terminal) to verify that if you want to be sure.
  * Ensure that no program other than your flashing tool uses the serial port.
  * Ensure that your USB-to-serial adapter supplies enough current for the device; if your laptop senses that the USB disconnects, it's a sign of reset due to limited current. 
  * Double check the wire connections.
@@ -111,4 +129,28 @@ If the flashing operation fails, here are some ideas:
 
 #### Serial Terminal
 
-!!! TODO !!!
+Using a serial terminal to see what the ESP chip has to say at boot can be a good way of troubleshooting flashing issues.
+
+If you're a Windows user, install your favorite serial terminal program. [Termite](https://www.compuphase.com/software_termite.htm) is just one of the many available solutions.
+
+If you're running Linux or macOS, you can install the PySerial Python package that comes with the `miniterm.py` command line utility:
+
+    pip install pyserial
+
+Then you can run miniterm as follows (replacing `/dev/ttyUSB0` with your actual serial port, `74880` being the fixed bootloaderbaud rate):
+
+    miniterm.py /dev/ttyUSB0 74880
+
+The boot sequence contains the following line (or similar) indicating the boot mode:
+ 
+    ets Jan  8 2013,rst cause: 1, boot mode:(1,6)
+
+The first value of the boot mode pair will be `1` when device boots in bootloader mode and should be `3` when it boots in normal execution mode.
+
+In normal execution mode, the boot will carry on indicating the flash parameters and user program number, e.g.:
+
+    2nd boot version : 1.7
+      SPI Speed      : 40 MHz 
+      SPI Mode       : QIO
+      SPI Flash Size & Map: 8MBit (512KB+512KB)
+    jump to user2 @ 81000
