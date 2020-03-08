@@ -6,4 +6,4 @@
 
 [[Tuya Convert OS]]
 
-[[USB To Serial Adapter]
+[[USB To Serial Adapter]]
