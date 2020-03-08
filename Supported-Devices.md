@@ -13,6 +13,7 @@
  * [[Blitzwolf SHP5]]
  * [[Blitzwolf SHP6]]
  * [[Blitzwolf SHP8]]
+ * [[Blitzwolf SS1]]
  * [[Sonoff S2X]]
 
 ## Temperature/Humidity Sensors
