@@ -1,7 +1,7 @@
 ## Light Switches
  * [[Blitzwolf SS3]]
- * [[Sonoff Touch]]
  * [[Sonoff Slampher]]
+ * [[Sonoff Touch]]
 
 ## Powermeters
  * [[ZMAi 90]]
