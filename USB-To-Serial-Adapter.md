@@ -1,3 +1,14 @@
+
+ * [About](#about)
+ * [Characteristics](#characteristics)
+     * [Connectors](#connectors)
+     * [Available Pins](#available-pins)
+     * [Logic Levels](#logic-levels)
+     * [Power Supply](#power-supply)
+ * [Drivers](#drivers)
+ * [Where To Buy](#where-to-buy)
+ * [Modifications](#modifications)
+ * [Usage](#usage)
  
 ---
 
@@ -16,6 +27,8 @@ While there are many USB-to-serial adapters available on the market, you should 
 #### Connectors
 
 Look for converters that are terminated with wires or connectors or that allow attaching or soldering your own wires. Stay away from those terminated with a DB9 connector; you don't need a classic RS-232 serial port.
+
+#### Available Pins
 
 The adapter should have the following pins/wires available: `GND`, `TX`, `RX` and `VCC` (with possible different namings).
 
