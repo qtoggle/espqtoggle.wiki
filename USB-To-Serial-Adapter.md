@@ -30,7 +30,7 @@ Look for converters that are terminated with wires or connectors or that allow a
 
 #### Available Pins
 
-The adapter should have the following pins/wires available: `GND`, `TX`, `RX` and `VCC` (with possible different namings).
+The adapter should have the following pins/wires available: `GND`, `TX`, `RX` and `VCC` (with possibly different namings).
 
 #### Logic Levels
 
