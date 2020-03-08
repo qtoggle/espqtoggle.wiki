@@ -29,7 +29,7 @@ Aside from the serial connection, your USB-to-serial convertor will be used to p
 
 It must supply enough current for the chip, which is at least 200mA. Many converters don't supply this much at 3.3V. The presence of a big round capacitor on the board usually indicates the capability of supplying larger currents:
 
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/usb-to-serial-capacitor.jpg)
+![](https://github.com/qtoggle/espqtoggle/wiki/images/usb-to-serial-capacitor.jpg)
 
 
 ## Drivers
@@ -56,11 +56,11 @@ On AliExpress:
 
 If your adapter is not terminated with pins that can be easily inserted into programming sockets, you'll need to connect or solder jumper wires to it:
 
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/dupont-male-pin.jpg)
+![](https://github.com/qtoggle/espqtoggle/wiki/images/dupont-male-pin.jpg)
 
 Some devices require a secondary `GND` wire to be temporarily connected to their `GPIO0` pin during boot, so that they boot in bootloader/flashing mode. You'll need to manually connect another wire to the existing ground (black) wire:
 
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/usb-to-serial-secondary-gnd.jpg)
+![](https://github.com/qtoggle/espqtoggle/wiki/images/usb-to-serial-secondary-gnd.jpg)
 
 
 ## Usage
