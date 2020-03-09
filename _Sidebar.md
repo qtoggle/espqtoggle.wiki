@@ -2,10 +2,11 @@
 
 #### [[Supported Devices]]
 
-#### [[Tuya Convert OS]]
+#### Installing Firmware
+ * [[Tuya Convert OS]]
+ * [[Flashing]]
+ * [[USB To Serial Adapter]]
 
-#### [[Flashing]]
-
-#### [[USB To Serial Adapter]]
+#### [[Initial Setup]]
 
 #### [[Compiling]]
