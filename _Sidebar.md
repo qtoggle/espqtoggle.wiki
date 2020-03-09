@@ -1,11 +1,11 @@
-[[Home]]
+#### [[Home]]
 
-[[Supported Devices]]
+#### [[Supported Devices]]
 
-[[Tuya Convert OS]]
+#### [[Tuya Convert OS]]
 
-[[Flashing]]
+#### [[Flashing]]
 
-[[USB To Serial Adapter]]
+#### [[USB To Serial Adapter]]
 
-[[Compiling]]
+#### [[Compiling]]
