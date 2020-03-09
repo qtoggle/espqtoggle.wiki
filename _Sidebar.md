@@ -2,8 +2,8 @@
 
 [[Supported Devices]]
 
-[[Flashing]]
+Installing
+ * [[Tuya Convert OS]]
+ * [[Flashing]]
+ * [[USB To Serial Adapter]]
 
-[[Tuya Convert OS]]
-
-[[USB To Serial Adapter]]
