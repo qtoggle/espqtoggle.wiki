@@ -16,5 +16,4 @@ Head over to the [latest release](https://github.com/qtoggle/espqtoggle/releases
 
 ## Compiling
 
-The [compiling](https://github.com/qtoggle/espqtoggle/wiki/Compiling) page will guide you through compiling the source
-code.
+The [[compiling]] page will guide you through compiling the source code.
