@@ -11,6 +11,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/blitzwolf-ss1/blitzwolf-ss1.jpg)
+
 #### Description
 
 [Blitzwolf SS1](https://www.blitzwolf.com/3680W-EU-Wifi-Smart-In-wall-Socket-p-354.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070) is a smart switch controller.

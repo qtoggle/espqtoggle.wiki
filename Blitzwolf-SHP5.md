@@ -11,6 +11,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/blitzwolf-shp5/blitzwolf-shp5.jpg)
+
 #### Description
 
 [Blitzwolf SHP5](https://www.blitzwolf.com/BlitzWolf-BW-SHP5-3680W-EU-Wifi-Socket-Smart-Charger-with-Dual-USB-Ports-Compatible-with-French-Standard,-Works-with-Alexa,-Scheduled-Control,-Remote-Control,-Monitor-Power-Use-p-326.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070) is a smart socket, featuring:

@@ -12,6 +12,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/blitzwolf-ss3/blitzwolf-ss3.jpg)
+
 #### Description
 
 [Blitzwolf SS3](https://www.blitzwolf.com/WIFI-Touch-Remote-Wall-Smart-Switch-p-406.html) is a smart touch lightswitch.

@@ -11,6 +11,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/zmai-90/zmai-90.jpg)
+
 #### Description
 
 [ZMAi-90](https://www.ifreeq.cn/product-page/zmai-90-tuya-wi-fi-smart-electricity-meter), also known as WDS688, is a is a single-phase DIN rail smart power meter.

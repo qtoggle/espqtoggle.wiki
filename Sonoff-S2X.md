@@ -14,6 +14,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-s2x/sonoff-s2x.jpg)
+
 #### Description
 
 [Sonoff S20](https://www.itead.cc/smart-socket.html) and [Sonoff S26](https://www.itead.cc/sonoff-s26-wifi-smart-plug.html) are smart plugs, featuring one remotely controllable socket.
@@ -57,11 +59,11 @@ There aren't any significant technical differences between the two models.
 2. Read the [[flashing|Flashing]] instructions and *be prepared* to follow the flashing procedure.
 3. Open the device by unscrewing the screws on the back of the device:
 
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-s2x-disassemble.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-s2x/sonoff-s2x-disassemble.jpg)
 
 4. Take out the board and identify the RX, TX, GND and VCC pads:
     
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-s2x-board.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-s2x/sonoff-s2x-board.jpg)
 
 5. Solder a wire on each of the four pads.
 6. Ensure the USB-to-serial adapter is **not** plugged into your laptop.

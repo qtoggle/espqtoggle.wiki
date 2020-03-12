@@ -13,6 +13,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-th/sonoff-th.jpg)
+
 #### Description
 
 [Sonoff TH](https://www.itead.cc/sonoff-th.html) is a relay board equipped with temperature and humidity sensor.
@@ -54,11 +56,11 @@ By default, it runs Sonoff proprietary firmware.
 2. Read the [[flashing|Flashing]] instructions and *be prepared* to follow the flashing procedure.
 3. Open the device by unscrewing the screws:
 
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-th-disassemble.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-th/sonoff-th-disassemble.jpg)
 
 4. Take out the board and identify the RX, TX, GND and VCC pads:
     
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-th-board.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-th/sonoff-th-board.jpg)
 
 5. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
 6. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC.

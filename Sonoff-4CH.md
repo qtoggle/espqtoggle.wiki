@@ -14,6 +14,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-4ch/sonoff-4ch.jpg)
+
 #### Description
 
 [Sonoff 4CH](https://www.itead.cc/sonoff-4ch.html) and [Sonoff 4CH Pro](https://www.itead.cc/sonoff-4ch-pro.html) are 4-channel Wi-Fi smart relay boards.
@@ -66,11 +68,11 @@ By default, they run Sonoff proprietary firmware.
 2. Read the [[flashing|Flashing]] instructions and *be prepared* to follow the flashing procedure.
 3. Open the device by unscrewing the 4 screws:
 
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-4ch-disassemble.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-4ch/sonoff-4ch-disassemble.jpg)
 
 4. Take out the board and identify the RX, TX, GND and VCC connectors. For the "Pro" model, also identify the GPIO0 pad:
     
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/sonoff-4ch-boards.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-4ch/sonoff-4ch-boards.jpg)
 
 5. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
 6. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC.

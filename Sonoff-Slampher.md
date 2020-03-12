@@ -13,6 +13,8 @@
 
 ## Device
 
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-slampher/sonoff-slampher.jpg)
+
 #### Description
 
 [Sonoff Slampher](https://www.itead.cc/slampher.html) is a smart light bulb holder.
