@@ -15,7 +15,7 @@
 
 #### Description
 
-[Blitzwolf SS1](https://www.blitzwolf.com/3680W-EU-Wifi-Smart-In-wall-Socket-p-354.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070) is a smart switch controller.
+[Blitzwolf SS1](https://www.blitzwolf.com/BlitzWolf-BW-SS1-WiFi-Smart-Switch-Controller-15A3300W-Maximum-Load-with-Remote-Control,-Timer,-Voice-Control,-State-Feedback-and-Device-Sharing-p-359.html) is a smart switch controller.
 
 By default, it runs Tuya proprietary firmware.
 
