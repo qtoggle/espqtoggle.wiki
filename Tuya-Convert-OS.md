@@ -41,7 +41,7 @@ You could temporarily repurpose a Raspberry Pi board for Tuya conversion, as onc
 
     If you plan to connect the Raspberry Pi to your Wi-Fi network, create a file called `wpa_supplicant.conf` on the boot partition with the following content:
 
-    ##### `wpa_supplicant.conf`
+    ##### `wpa_supplicant.conf:`
     ```
     ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
     update_config=1
