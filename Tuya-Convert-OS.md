@@ -35,22 +35,12 @@ You could temporarily repurpose a Raspberry Pi board for Tuya conversion, as onc
 ## Procedure
 
 1. Download the Tuya Convert OS image from the [latest release](https://github.com/qtoggle/tuya-convert-os/releases/latest) page.
+
 2. Extract the compressed image.
+
 3. Follow [these instructions](https://www.raspberrypi.org/documentation/installation/installing-images/) to write the OS image on your SD card.
-4. If you plan to use your Raspberry Pi with a wired connection, plug in the ethernet cable.
 
-    If you plan to connect the Raspberry Pi to your Wi-Fi network, create a file called `wpa_supplicant.conf` on the boot partition with the following content:
-
-    ##### `wpa_supplicant.conf:`
-    ```
-    ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-    update_config=1
-    
-    network={
-        ssid="your_ssid"
-        psk="your_network_key"
-    }
-    ```
+4. Connect the Raspberry Pi to your local network, using an ethernet cable. Don't use your Wi-Fi network, as the Wi-Fi adapter will be used for the conversion.
 
 5. Boot your Raspberry Pi with the freshly written SD card. Find its IP address using one of the following methods (the hostname you should be looking for is `tuya-convert`):
 
@@ -71,19 +61,19 @@ You could temporarily repurpose a Raspberry Pi board for Tuya conversion, as onc
 
 11. Go to the [latest release](https://github.com/qtoggle/espqtoggle/releases/latest) page and copy the link to the `firmware.bin` file corresponding to your device. Paste it into the URL input box from previous step. **Make sure you choose the correct firmware**. Flashing the wrong firmware may brick your device!
 
-12. In the Tuya Convert OS user interface, check the two check boxes and press the *Start Flash* button. Wait until flashing completes. It should take less than a minute. In case of error, see [Troubleshooting](#troubleshooting).
+12. In the Tuya Convert OS user interface, leave the flash parameters as they are (they should be automatically detected) and press the *Start Flash* button. Wait until flashing completes. It should take less than a minute. In case of error, see [Troubleshooting](#troubleshooting).
 
-13. Your device should now run the espQToggle firmware. Follow the [[initial setup|Initial-Setup]] instructions to connect the device to Wi-Fi and add it to your qToggle system.
+13. Disconnect your device from AC and reconnect it back. It should now run the espQToggle firmware. Follow the [[initial setup|Initial-Setup]] instructions to connect the device to Wi-Fi and add it to your qToggle system.
 
 
 ## Troubleshooting
 
 In case the conversion or the flashing process fails, here are a few ideas:
 
+ * Repeat the procedure a couple of times, as it may not succeed the first time.
  * Ensure the device is powered.
  * Ensure that the device is in pairing mode.
  * Ensure that you only convert one device at a time.
  * Connect a secondary USB Wi-Fi adapter to your Raspberry Pi and reboot it. This will ensure another client is connected to the temporary access point, facilitating packet broadcasting in some cases.
- * Repeat the procedure a couple of times, as it may not succeed the first time.
 
 If the device simply cannot be converted, your only choice is to disassemble it, connect a a [[USB-to-serial adapter|USB-To-Serial-Adapter]] and follow the [[flashing|Flashing]] procedure to install the firmware file.
