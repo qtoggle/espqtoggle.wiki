@@ -44,7 +44,7 @@ Don't try to visit its IP address with a browser, though; in client mode, the de
 
 ## Adoption
 
-Devices running espQToggle will expose the [qToggle API](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0). APIs are intended to be used by programs, not users. Use a *hub* running [qToggleServer](https://github.com/qtoggle/qtoggleserver) to adopt it and you'll be able to view its data and/or control it via the hub's app.
+Devices running espQToggle will expose the [qToggle API](https://github.com/qtoggle/docs/wiki/API-Specifications). APIs are intended to be used by programs, not users. Use a *hub* running [qToggleServer](https://github.com/qtoggle/qtoggleserver) to adopt it and you'll be able to view its data and/or control it via the hub's app.
 
 Unless you already have a qToggleServer setup, the [Getting Started](https://github.com/qtoggle/qtoggleserver/wiki/Getting-Started) page will help you install one.
 
