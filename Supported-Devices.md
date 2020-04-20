@@ -18,3 +18,4 @@
 
 ## Temperature/Humidity Sensors
  * [[Sonoff TH]]
+ * [[Shelly H&T]]
