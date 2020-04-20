@@ -56,7 +56,7 @@ Internally, it contains an HTS221 humidity & temperature sensor and a STM32L031 
 
 4. Identify the RX, TX, GND, VCC and GPIO connectors:
     
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/sonoff-4ch/shelly-ht-board.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/shelly-ht/shelly-ht-board.jpg)
 
 5. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
 6. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC.
