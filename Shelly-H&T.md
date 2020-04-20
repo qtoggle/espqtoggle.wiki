@@ -1,7 +1,6 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
      * [Ports](#ports)
      * [Flash Parameters](#flash-parameters)
  * [Installation](#installation)
