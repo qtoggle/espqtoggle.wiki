@@ -18,4 +18,4 @@
 
 ## Temperature/Humidity Sensors
  * [[Sonoff TH]]
- * [[Shelly H&T|https://github.com/qtoggle/espqtoggle/wiki/Shelly-H&T]]
+ * [[Shelly HT|https://github.com/qtoggle/espqtoggle/wiki/Shelly-HT]]
