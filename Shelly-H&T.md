@@ -25,7 +25,7 @@ Internally, it contains an HTS221 humidity & temperature sensor and a STM32L031 
 
 :warning: The current espQToggle firmware does not allow sleep modes, meaning that **you can't run your Shelly H&T device on battery**, or you'll drain the battery within less than an hour.
 
-Please note that due to the fact that the LED is controlled by the secondary microcontroller, it cannot be blinked while in AP mode or setup mode.
+:warning: Please note that due to the fact that the LED is controlled by the secondary microcontroller, it won't blink while in AP mode or setup mode.
 
 #### Ports
 
