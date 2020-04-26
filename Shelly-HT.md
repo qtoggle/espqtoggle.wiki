@@ -63,7 +63,10 @@ Internally, it contains an HTS221 humidity & temperature sensor and a STM32L031 
 6. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC.
 7. Ensure device will boot into bootloader mode by connecting the second GND wire of your USB-to-serial adapter to the GPIO0 header.
 8. Plug the USB-to-serial adapter into your laptop, effectively powering the ESP chip on the board.
-9. If the device did not boot when plugging in the adapter, disconnect and reconnect the VCC wire.
+
+    **Note**: if the device does not boot when plugging in the adapter, disconnect and reconnect the VCC wire.  
+    **Note**: if the device still doesn't want to boot, try connecting the VCC wire to the `+` battery connector of the device.
+
 10. Follow the [[flashing|Flashing]] procedure to flash the espQToggle firmware on the ESP chip.
 11. Disconnect all wires and reassemble the device.
 
