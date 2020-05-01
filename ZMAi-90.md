@@ -15,7 +15,7 @@
 
 #### Description
 
-[ZMAi-90](https://www.ifreeq.cn/product-page/zmai-90-tuya-wi-fi-smart-electricity-meter), also known as WDS688, is a is a single-phase DIN rail smart power meter.
+[ZMAi-90](https://www.ifreeq.cn/product-page/zmai-90-tuya-wi-fi-smart-electricity-meter), also known as WDS688, is a single-phase DIN rail smart power meter.
 
 By default, it runs Tuya proprietary firmware.
 
