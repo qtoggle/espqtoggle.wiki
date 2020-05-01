@@ -55,7 +55,7 @@ Adding your device to the hub should be as easy as entering its URL in the *Devi
 
 Initially (or after a factory reset), the device needs to be provisioned with the configuration corresponding to its model. This normally happens automatically as soon as the device is connected to the Internet and can download the configuration.
 
-Some devices may come come in different models. For example, [Sonoff Touch](https://github.com/qtoggle/espqtoggle/wiki/Sonoff-Touch) has either 1, 2 or 3 channels. For these devices, you'll be able to change its model via the qToggleServer app. Whenever you change a device model, it will download and provision with the corresponding configuration.
+Some devices may come in different models. For example, [Sonoff Touch](https://github.com/qtoggle/espqtoggle/wiki/Sonoff-Touch) has either 1, 2 or 3 channels. For these devices, you'll be able to change its model via the qToggleServer app. Whenever you change a device model, it will download and provision with the corresponding configuration.
 
 If for some reason this does not happen automatically, you can do it yourself from the [qToggleServer app](https://github.com/qtoggle/qtoggleserver/wiki/Web-App), in the *Devices > Your Device > Provisioning* page.
 
