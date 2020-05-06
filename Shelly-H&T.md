@@ -55,7 +55,7 @@ Internally, it contains an HTS221 humidity & temperature sensor and a STM32L031 
 
     ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/shelly-ht/shelly-ht-disassemble.jpg)
 
-4. Identify the RX, TX, GND, VCC and GPIO connectors:
+4. Identify the RX, TX, GND, VCC and GPIO0 connectors:
     
     ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/shelly-ht/shelly-ht-board.jpg)
 
@@ -64,11 +64,11 @@ Internally, it contains an HTS221 humidity & temperature sensor and a STM32L031 
 7. Ensure device will boot into bootloader mode by connecting the second GND wire of your USB-to-serial adapter to the GPIO0 header.
 8. Plug the USB-to-serial adapter into your laptop, effectively powering the ESP chip on the board.
 
-    **Note**: if the device does not boot when plugging in the adapter, disconnect and reconnect the VCC wire.  
+    **Note**: if the device does not boot when plugging in the adapter, disconnect and reconnect the VCC wire.
     **Note**: if the device still doesn't want to boot, try connecting the VCC wire to the `+` battery connector of the device.
 
-10. Follow the [[flashing|Flashing]] procedure to flash the espQToggle firmware on the ESP chip.
-11. Disconnect all wires and reassemble the device.
+9. Follow the [[flashing|Flashing]] procedure to flash the espQToggle firmware on the ESP chip.
+10. Disconnect all wires and reassemble the device.
 
 
 ## Next Steps

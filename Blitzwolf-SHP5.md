@@ -31,6 +31,12 @@ By default, it runs Tuya proprietary firmware.
 |`usb_output`|usb output control|5|high|
 |`power_output`|power output control|14|high|
 |`button`|on-off/reset button|16|low|
+|`active_power`|active power consumption| | |
+|`apparent_power`|apparent power consumption| | |
+|`power_factor`|power factor| | |
+|`energy`|consumed energy| | |
+|`voltage`|voltage| | |
+|`current`|current| | |
 |*not exposed*|Wi-Fi led|2|low|
 
 #### Flash Parameters
