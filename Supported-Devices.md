@@ -1,12 +1,12 @@
+## LED Controllers
+ * [[Arilux AL LC06]]
+ * [[Shelly RGBW2]]
+
 ## Light Switches
  * [[Blitzwolf SS3]]
  * [[Shelly 1]]
  * [[Sonoff Slampher]]
  * [[Sonoff Touch]]
-
-## LED Controllers
- * [[Arilux AL LC06]]
- * [[Shelly RGBW2]]
 
 ## Powermeters
  * [[ZMAi 90]]
