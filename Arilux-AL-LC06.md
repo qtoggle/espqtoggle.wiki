@@ -13,7 +13,7 @@
 
 ## Device
 
-![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/arilux-ar-lc06/arilux-ar-lc06.jpg)
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/arilux-al-lc06/arilux-al-lc06.jpg)
 
 #### Description
 

@@ -49,7 +49,7 @@
 2. Read the [[flashing|Flashing]] instructions and *be prepared* to follow the flashing procedure.
 3. Identify the RX, TX, GND, VCC and GPIO0 connectors:
     
-    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/shelly-1/shelly-1-connect.jpg)
+    ![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/shelly-rgbw2/shelly-rgbw2-connect.jpg)
 
 4. Ensure the USB-to-serial adapter is **not** plugged into your laptop.
 5. Connect the following USB-to-serial adapter wires to their corresponding connectors on the board: RX, TX, GND and VCC .
