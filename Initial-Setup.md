@@ -18,7 +18,7 @@
 ### Parameters
 
 When the device is flashed with espQToggle firmware (or after a factory reset), it starts its internal Wi-Fi access point mode with the following parameters:
- * SSID (network name): `espXXXXXXXX`, where `XXXXXXXX` is the device serial number
+ * SSID (network name): `esp-XXXXXXXX`, where `XXXXXXXX` is the device serial number
  * PSK (network key): empty, open network
  * IP network: `192.168.5.0/24`
  * own IP address: `192.168.5.1`
@@ -37,7 +37,7 @@ After applying the settings, your device will restart in Wi-Fi client mode and w
 When the device has been supplied Wi-Fi network settings, it will try to connect to the corresponding network indefinitely. Once connected, you should find its IP address. Here are some methods to do that:
  * smart phone apps like Fing to scan your network
  * looking through your router's DHCP leases
- * accessing `espXXXXXXXX.local` may work on your local network
+ * accessing `esp-XXXXXXXX.local` may work on your local network
 
 Don't try to visit its IP address with a browser, though; in client mode, the device won't display any friendly user interface. You'll need to add it to a hub to actually use it.
 
