@@ -66,9 +66,9 @@ If for some reason this does not happen automatically, you can do it yourself fr
 
 If you can't reach your device in your network or you simply want to reconfigure its network settings, you can enable the [Wi-Fi AP mode](#wi-fi-ap-mode).
 
-Just press and hold the device button for 5 seconds, until the [Wi-Fi LED](#wi-fi-led) starts blinking fast (for devices that have such a LED). If device has more than one button, try all of them, in turn.
+Just press and hold the device button for about 5 seconds, until the [Wi-Fi LED](#wi-fi-led) starts blinking fast (for devices that have such a LED). If device has more than one button, try all of them, in turn.
 
-To turn off the AP mode, either complete the [network configuration](#configuration) or press and hold the button for another 5 seconds,until the LED stops blinking.
+To turn off the AP mode, either complete the [network configuration](#configuration) or press and hold the button for another at least 5 seconds, until the LED stops blinking.
 
 ### Wi-Fi LED
 
