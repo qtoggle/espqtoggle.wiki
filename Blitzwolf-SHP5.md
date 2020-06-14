@@ -23,6 +23,8 @@
 
 By default, it runs Tuya proprietary firmware.
 
+There's no power management support for this device in the current version of espQToggle.
+
 #### Ports
 
 |Id|Description|GPIO|Active|
