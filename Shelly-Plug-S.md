@@ -13,7 +13,7 @@
 
 ## Device
 
-![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/shelly-plug-s/shelly-plug-s.png)
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/shelly-plug-s/shelly-plug-s.jpg)
 
 #### Description
 
