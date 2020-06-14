@@ -19,6 +19,8 @@
 
 [Shelly 2.5](https://shelly.cloud/products/shelly-25-smart-home-automation-relay/) is a smart Wi-Fi-operated switch, featuring two cannels and power metering. By default, it runs the Shelly proprietary firmware.
 
+There is no power management support in the current espQToggle firmware.
+
 #### Flash Parameters
 
  * flash mode: DIO
