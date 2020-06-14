@@ -1,6 +1,7 @@
 
  * [Device](#device)
      * [Description](#description)
+     * [Available Models](#available-models)
      * [Ports](#ports)
      * [Flash Parameters](#flash-parameters)
  * [Installation](#installation)
@@ -21,6 +22,11 @@
  * power metering
 
 By default, it runs Tuya proprietary firmware.
+
+#### Available Models
+
+ * 2300W (10A)
+ * 3450W (15A)
 
 #### Ports
 

@@ -1,6 +1,7 @@
 
  * [Device](#device)
      * [Description](#description)
+     * [Available Models](#available-models)
      * [Flash Parameters](#flash-parameters)
  * [Installation](#installation)
  * [Next Steps](#next-steps)
@@ -17,9 +18,14 @@
 [Blitzwolf SHP10](https://www.blitzwolf.com/3680W-16A-WIFI-Smart-Socket-p-453.html) is a smart plug, featuring:
 
  * one remotely controllable socket
- * power metering
+ * power metering (only model POA6204582)
 
 By default, it runs Tuya proprietary firmware.
+
+#### Available Models
+
+ * POA6204581
+ * POA6204582 (with power metering)
 
 #### Flash Parameters
 
