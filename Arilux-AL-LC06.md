@@ -1,6 +1,7 @@
 
  * [Device](#device)
      * [Description](#description)
+     * [Pins](#pins)
      * [Ports](#ports)
      * [Flash Parameters](#flash-parameters)
  * [Installation](#installation)
@@ -19,17 +20,28 @@
 
 Arilux AL-LC06 is a smart LED strip controller with 6 channels. By default, it runs proprietary firmware.
 
+#### Pins
+
+|Number|Description|Driver|Function|
+|:---:|:---:|:---:|:---:|
+|14|Red PWM percent|pwm|duty_cycle|
+|12|Green PWM percent|pwm|duty_cycle|
+|13|Blue PWM percent|pwm|duty_cycle|
+|5|Cold white PWM percent|pwm|duty_cycle|
+|15|Warm white PWM percent|15|duty_cycle|
+|0|On-Off/Reset button|gpio|input_active_low|
+|2|Wi-Fi led|gpio|output_active_low|
+
 #### Ports
 
-|Id|Description|GPIO|Active|
+|Id|Type|Pin|Description|
 |:---:|:---:|:---:|:---:|
-|`red_value`|red PWM percent|14|pwm|
-|`green_value`|green PWM percent|12|pwm|
-|`blue_value`|blue PWM percent|13|pwm|
-|`cold_white_value`|cold white PWM percent|5|pwm|
-|`warm_white_value`|warm white PWM percent|15|pwm|
-|`button`|on-off/reset button|0|low|
-|*not exposed*|Wi-Fi led|2|low|
+|`red_value`|number|14|Red percent|
+|`green_value`|number|12|Green percent|
+|`blue_value`|number|13|Blue percent|
+|`cold_white_value`|number|5|Cold white percent|
+|`warm_white_value`|number|15|Warm white percent|
+|`button`|boolean|0|Reset button, active low|
 
 #### Flash Parameters
 
