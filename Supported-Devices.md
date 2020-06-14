@@ -5,6 +5,7 @@
 ## Light Switches
  * [[Blitzwolf SS3]]
  * [[Shelly 1]]
+ * [[Shelly 2.5]]
  * [[Sonoff Slampher]]
  * [[Sonoff Touch]]
 
@@ -19,8 +20,11 @@
 ## Sockets, Plugs, Outlets
  * [[Blitzwolf SHP5]]
  * [[Blitzwolf SHP6]]
+ * [[Blitzwolf SHP7]]
  * [[Blitzwolf SHP8]]
  * [[Blitzwolf SHP9]]
+ * [[Blitzwolf SHP10]]
+ * [[Shelly Plug S]]
  * [[Sonoff S2X]]
 
 ## Temperature/Humidity Sensors
