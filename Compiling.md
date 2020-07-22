@@ -24,11 +24,17 @@
  2. Run the `espqtoggle-builder` Docker container:
 
         docker run -it --rm -v /path/to/espqtoggle:/src qtoggle/espqtoggle-builder
+        
+    Always specify full path to your espqtoggle folder, when supplying arguments to `-v`.
 
  3. It should generate the following files:
 
         /path/to/espqtoggle/build/user{1,2}.bin
         /path/to/espqtoggle/build/firmware-${flash_mode}-${flash_freq}.bin
+    
+    Being built by Docker, your compiled files will be owned by `root`. If you don't like that, reown them:
+    
+        sudo chown -R youruser /path/to/espqtoggle/build
 
 
 ## Manual Compiling
