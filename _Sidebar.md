@@ -9,5 +9,6 @@
 
 #### [[Initial Setup]]
 
-#### [[Development]]
+#### Development
  * [[Compiling]]
+ * [[Peripherals]]
