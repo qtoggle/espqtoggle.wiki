@@ -9,8 +9,9 @@
 
 #### [[Initial Setup]]
 
-#### Development
- * [[Compiling]]
+#### [[Provisioning]]
  * [[Peripherals]]
  * [[System Configuration]]
- * [[Provisioning]]
+
+#### Development
+ * [[Compiling]]
