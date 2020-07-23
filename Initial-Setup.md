@@ -1,19 +1,19 @@
 
- * [Wi-Fi AP Mode](#wi-fi-ap-mode)
+ * [Setup Mode](#setup-mode)
      * [Parameters](#parameters)
      * [Configuration](#configuration)
  * [Wi-Fi Client Mode](#wi-fi-client-mode)
  * [Adoption](#adoption)
  * [Provisioning](#provisioning)
  * [Troubleshooting](#troubleshooting)
-    * [Enabling AP Mode](#enabling-ap-mode)
-    * [Wi-Fi LED](#wi-fi-led)
+    * [Entering Setup Mode](#entering-setup-mode)
+    * [Status LED](#status-led)
     * [Factory Reset](#factory-reset)
 
 ---
 
 
-## Wi-Fi AP Mode
+## Setup Mode
 
 ### Parameters
 
@@ -62,18 +62,18 @@ If for some reason this does not happen automatically, you can do it yourself fr
 
 ## Troubleshooting
 
-### Enabling AP Mode
+### Entering Setup Mode
 
-If you can't reach your device in your network or you simply want to reconfigure its network settings, you can enable the [Wi-Fi AP mode](#wi-fi-ap-mode).
+If you can't reach your device in your network or you simply want to reconfigure its network settings, you can enable the [setup mode](#setup-mode).
 
-Just press and hold the device button for about 5 seconds, until the [Wi-Fi LED](#wi-fi-led) starts blinking fast (for devices that have such a LED). If device has more than one button, try all of them, in turn.
+Just press and hold the device button for about 5 seconds, until the [Status LED](#status-led) starts blinking fast (for devices that have such a LED). If device has more than one button, try all of them, in turn.
 
-To turn off the AP mode, either complete the [network configuration](#configuration) or press and hold the button for another at least 5 seconds, until the LED stops blinking.
+To exit setup mode, either complete the [network configuration](#configuration) or press and hold the button for another at least 5 seconds, until the LED stops blinking.
 
-### Wi-Fi LED
+### Status LED
 
 Most devices are equipped with a LED that indicates the Wi-Fi connection status, as follows:
- * the LED will blink fast while in AP mode
+ * the LED will blink fast while in setup mode
  * when the LED blinks slowly, the device attempts to connect to the Wi-Fi network
  * when the LED is off, the device is connected to the network
 
@@ -81,4 +81,4 @@ Most devices are equipped with a LED that indicates the Wi-Fi connection status,
 
 If you misconfigured your device and you need to bring it back to factory defaults, you can do that by pressing and holding the device button for 20 seconds.
 
-After a factory reset, the device enters the [Wi-Fi AP mode](#wi-fi-ap-mode) and you can start over with the configuration.
+After a factory reset, the device will enter [setup mode](#setup-mode) and you can start over with the configuration.
