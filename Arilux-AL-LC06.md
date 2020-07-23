@@ -34,11 +34,11 @@ Provisioning configuration name: [`espqtoggle/arilux/al-lc06`](https://provision
 
 |Number|Description|Remarks|
 |:---:|:---:|:---:|
-|14|red PWM percent||
-|12|green PWM percent||
-|13|blue PWM percent||
-|5|cold white PWM percent||
-|15|warm white PWM percent||
+|14|red PWM||
+|12|green PWM||
+|13|blue PWM||
+|5|cold white PWM||
+|15|warm white PWM||
 |0|setup mode button|active low|
 |2|status LED|active low|
 
