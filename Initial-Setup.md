@@ -35,6 +35,8 @@ Adopting your device on the hub should be as easy as using the *Devices > Add De
  * the device is close enough to the hub so that the (temporary) Wi-Fi connection between them can be established
  * the hub has been properly configured to be able to discover devices (running [qToggleOS](https://github.com/qtoggle/qtoggleos) offers the best out-of-the-box experience)
 
+Behind the scenes, while in setup mode, the device will continuously try to connect to the Wi-Fi AP with the SSID (network name) `qToggleSetup` and no PSK (network key). The hub will start a temporary AP with these parameters and will wait for devices in setup mode to connect. It will then configure and adopt them.
+
 ### Manual Network Configuration
 
 While the access point is active on the ESP device, it will act as a *captive portal* for connected clients, presenting a configuration interface when accessed using a web browser. You can use your smart phone to connect to it provide the details necessary for its real network connection.
