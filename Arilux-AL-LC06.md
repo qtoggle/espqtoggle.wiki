@@ -1,9 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
+     * [Configuration](#configuration)
+     * [Flash Parameters](#flash-parameters)
      * [Pins](#pins)
      * [Ports](#ports)
-     * [Flash Parameters](#flash-parameters)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -20,33 +21,38 @@
 
 Arilux AL-LC06 is a smart LED strip controller with 6 channels. By default, it runs proprietary firmware.
 
-#### Pins
+#### Configuration
 
-|Number|Description|Driver|Function|
-|:---:|:---:|:---:|:---:|
-|14|Red PWM percent|pwm|duty_cycle|
-|12|Green PWM percent|pwm|duty_cycle|
-|13|Blue PWM percent|pwm|duty_cycle|
-|5|Cold white PWM percent|pwm|duty_cycle|
-|15|Warm white PWM percent|15|duty_cycle|
-|0|On-Off/Reset button|gpio|input_active_low|
-|2|Wi-Fi led|gpio|output_active_low|
-
-#### Ports
-
-|Id|Type|Pin|Description|
-|:---:|:---:|:---:|:---:|
-|`red_value`|number|14|Red percent|
-|`green_value`|number|12|Green percent|
-|`blue_value`|number|13|Blue percent|
-|`cold_white_value`|number|5|Cold white percent|
-|`warm_white_value`|number|15|Warm white percent|
-|`button`|boolean|0|Reset button, active low|
+Provisioning configuration name: [`espqtoggle/arilux/al-lc06`](https://provisioning.qtoggle.io/config/espqtoggle/arilux/al-lc06.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Description|Remarks|
+|:---:|:---:|:---:|
+|14|Red PWM percent||
+|12|Green PWM percent||
+|13|Blue PWM percent||
+|5|Cold white PWM percent||
+|15|Warm white PWM percent||
+|0|Setup mode button|active low|
+|2|Status LED|active low|
+
+#### Ports
+
+|Id|Type|Description|
+|:---:|:---:|:---:|
+|`push_button`|boolean|Setup button|
+|`pwm_freq`|number|PWM frequency|
+|`red_value`|number|Red percent|
+|`green_value`|number|Green percent|
+|`blue_value`|number|Blue percent|
+|`cold_white_value`|number|Cold white percent|
+|`warm_white_value`|number|Warm white percent|
 
 
 ## Installation
