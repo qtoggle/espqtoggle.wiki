@@ -61,8 +61,8 @@ Here's the general format of a provisioning file:
  * `version`: a number that represents the version of the provisioning file (increased at each change)
  * `peripherals`: the list of [[peripherals]] to be configured
  * `system`: the [[system configuration]]
- * `device`: attributes to be set on the device (see [#Device])
- * `ports`: a list of ports with their attributes (see [#Ports])
+ * `device`: attributes to be set on the device (see [Device](#device))
+ * `ports`: a list of ports with their attributes (see [Ports](#ports))
 
 #### Device
 
