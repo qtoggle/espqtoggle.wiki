@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
  * [Next Steps](#next-steps)
  
@@ -25,26 +27,31 @@ By default, it runs Tuya proprietary firmware.
 
 There's no power management support for this device in the current version of espQToggle.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`led`|power output indicator|0|low|
-|`usb_output`|usb output control|5|high|
-|`power_output`|power output control|14|high|
-|`button`|on-off/reset button|16|low|
-|`active_power`|active power consumption| | |
-|`apparent_power`|apparent power consumption| | |
-|`power_factor`|power factor| | |
-|`energy`|consumed energy| | |
-|`voltage`|voltage| | |
-|`current`|current| | |
-|*not exposed*|Wi-Fi led|2|low|
+Provisioning configuration name: [`espqtoggle/blitzwolf/shp5`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/shp5.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Description|Remarks|
+|:---:|:---:|:---:|
+|5|relay|active high|
+|16|setup mode button|active low|
+|2|status LED|active low|
+
+#### Ports
+
+|Id|Type|Description|
+|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|
+|`led`|boolean|on/off LED|
+|`relay`|boolean|AC relay|
+|`usb_relay`|boolean|USB relay|
 
 
 ## Installation
