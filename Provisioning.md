@@ -50,13 +50,13 @@ A provisioning file is in fact a JSON file containing a dictionary with keys and
 
 Here's the general format of a provisioning file:
 
-   {
-       "version": number,
-       "peripherals": [...],
-       "system": {...},
-       "device": {...},
-       "ports": [...]
-   }
+    {
+        "version": number,
+        "peripherals": [...],
+        "system": {...},
+        "device": {...},
+        "ports": [...]
+    }
 
  * `version`: a number that represents the version of the provisioning file (increased at each change)
  * `peripherals`: the list of [[peripherals]] to be configured
