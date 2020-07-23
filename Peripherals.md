@@ -31,10 +31,10 @@ In addition to peripherals, see [[System Configuration]] for details on how to c
 
 Each peripheral has the following properties:
 
- * type: a number indicating the peripheral type (see [Available Peripheral Types](#available-peripheral-types))
- * flags: a 32-bit integer used as bit flags, whose meaning are specific to each peripheral type
- * params: 56 bytes worth of data that is to be interpreted as indicated by each peripheral type (see below)
- * port_ids: a list of identifiers to be given to qToggle ports exposed by peripheral
+ * `type`: a number indicating the peripheral type (see [Available Peripheral Types](#available-peripheral-types))
+ * `flags`: a 32-bit integer used as bit flags, whose meaning are specific to each peripheral type
+ * `params`: 56 bytes worth of data that is to be interpreted as indicated by each peripheral type (see below)
+ * `port_ids`: a list of identifiers to be given to qToggle ports exposed by peripheral
 
 While the way parameters are interpreted is left to the implementation of each peripheral, the following recommendations will allow dealing with parameters of various data types in a common way:
  * the first 8 bytes should be used as 8 x 8-bit integers
