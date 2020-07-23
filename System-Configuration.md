@@ -15,20 +15,20 @@ There is a set of system parameters that is specific to each device type and tha
 
 #### Setup Button
 
- * pin: the pin where the setup button is connected (0..16, -1: setup button not available)
- * level: logic level of the pin when button is pressed
- * hold: number of seconds the button has to be held pressed to switch to (and from) [[setup mode|Initial-Setup#setup-mode]]
- * reset_hold: number of seconds the button has to be held pressed for a factory reset
+ * `pin`: the pin where the setup button is connected (0..16, -1: setup button not available)
+ * `level`: logic level of the pin when button is pressed
+ * `hold`: number of seconds the button has to be held pressed to switch to (and from) [[setup mode|Initial-Setup#setup-mode]]
+ * `reset_hold`: number of seconds the button has to be held pressed for a factory reset
 
 #### Status LED
 
- * pin: the pin where the status LED is connected (0..16, -1: status LED not available)
- * level: logic level of the pin when LED is lit
+ * `pin`: the pin where the status LED is connected (0..16, -1: status LED not available)
+ * `level`: logic level of the pin when LED is lit
 
 #### Battery
 
- * div: voltage divider factor x 1000 (0: battery not available)
- * voltages: a list of 6 voltage points (in mV) representing 0%, 20%, 40%, 60%, 80% and 100% battery state-of-charge
+ * `div`: voltage divider factor x 1000 (0: battery not available)
+ * `voltages`: a list of 6 voltage points (in mV) representing 0%, 20%, 40%, 60%, 80% and 100% battery state-of-charge
 
 
 ## API Endpoint
