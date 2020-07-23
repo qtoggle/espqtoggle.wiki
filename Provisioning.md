@@ -89,11 +89,11 @@ This API function requires `admin` access level.
 
 Returns the currently provisioned configuration.
 
-**Response** has the format indicated in [[Provisioning File Format]]. The `version` field will be missing when using the API endpoint, though.
+**Response** has the format indicated in [Provisioning File Format](#provisioning-file-format). The `version` field will be missing when using the API endpoint, though.
 
 #### `PUT /provisioning`
 
-Performs a [[manual provisioning]] by supplying the provisioning file.
+Performs a [manual provisioning](#manual-provisioning) by supplying the provisioning file.
 
 This API function requires `admin` access level.
 
