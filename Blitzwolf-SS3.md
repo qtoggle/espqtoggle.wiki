@@ -1,9 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
  * [Next Steps](#next-steps)
  
@@ -20,28 +21,43 @@
 
 By default, it runs Tuya proprietary firmware.
 
-#### Available Models
-
+Following models are available:
  * 1 channel
  * 2 channels
  * 3 channels
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`light1`|light 1 control|13|high|
-|`light2`|light 2 control|4|high|
-|`light3`|light 3 control|15|high|
-|`switch1`|touch switch 1/reset button|12|low|
-|`switch2`|touch switch 2|3|low|
-|`switch3`|touch switch 3|5|low|
-|*not exposed*|Wi-Fi led|0|low|
+Provisioning configuration name: [`espqtoggle/blitzwolf/ss3`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/ss3.json).
 
 #### Flash Parameters
 
  * flash mode: DIO
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|status LED|active low|
+|3|push button 2|active low|
+|4|relay 2|active high|
+|5|push button 3|active low|
+|12|push button 1|active low|
+|13|relay 1|active high|
+|15|relay 3|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button1`|boolean|on/off button 1, setup button|||
+|`push_button2`|boolean|on/off button 2||only models with 2 and 3 channels|
+|`push_button3`|boolean|on/off button 3||only models with 3 channels|
+|`relay1`|boolean|AC relay 1|||
+|`relay2`|boolean|AC relay 2||only models with 2 and 3 channels|
+|`relay3`|boolean|AC relay 3|only models with 3 channels||
+|`button_held`|button_held|button held status|||
 
 
 ## Installation

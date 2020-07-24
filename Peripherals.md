@@ -384,8 +384,8 @@ V9821 powermeter chip.
 |Index|Type|Writable|Description|Range/Unit|Remarks|
 |:-:|:-:|:-:|:-:|:-:|:-:|
 |0|number|no|active power|W||
-|1|number|no|reactive power|VA||
-|2|number|no|apparent power|VAR||
+|1|number|no|reactive power|VAR||
+|2|number|no|apparent power|VA||
 |3|number|no|power_factor|0..100 %||
 |4|number|no|energy|Wh||
 |5|number|no|current|A||

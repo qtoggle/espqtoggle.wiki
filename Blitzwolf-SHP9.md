@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
  * [Next Steps](#next-steps)
  
@@ -16,27 +18,40 @@
 #### Description
 
 [Blitzwolf SHP9](https://www.blitzwolf.com/BlitzWolf-BW-SHP9-15A-3300W-Smart-Power-Strip---3-Outlets-EU-with-Dual-USB-2.4A-Output,-Remote-Control,-Timing-Function,-Voice-Control,-Safety-Protection-and-Indicator-Light-p-417.html) is a smart power strip, featuring:
-
  * three remotely controllable sockets
  * two USB outputs
 
 By default, it runs Tuya proprietary firmware.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output1`|power output 1 control|12|high|
-|`power_output2`|power output 2 control|14|high|
-|`power_output3`|power output 3 control|5|high|
-|`usb_output`|USB output control|15|high|
-|`button`|on-off/reset button|13|low|
-|*not exposed*|Wi-Fi led|1|high|
+Provisioning configuration name: [`espqtoggle/blitzwolf/shp9`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/shp9.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|status LED|active low|
+|12|relay 1|active high|
+|14|relay 2|active high|
+|5|relay 3|active high|
+|15|USB relay|active high|
+|13|push button|active low|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay1`|boolean|AC relay 1|||
+|`relay2`|boolean|AC relay 2|||
+|`relay3`|boolean|AC relay 3|||
+|`usb_relay`|boolean|USB relay|||
 
 
 ## Installation

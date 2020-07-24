@@ -18,7 +18,6 @@
 #### Description
 
 [Blitzwolf SHP5](https://www.blitzwolf.com/BlitzWolf-BW-SHP5-3680W-EU-Wifi-Socket-Smart-Charger-with-Dual-USB-Ports-Compatible-with-French-Standard,-Works-with-Alexa,-Scheduled-Control,-Remote-Control,-Monitor-Power-Use-p-326.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070) is a smart socket, featuring:
-
  * one remotely controllable socket
  * two remotely controllable USB ports
  * power metering
@@ -38,20 +37,20 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/shp5`](https://provision
 
 #### Pins
 
-|Number|Description|Remarks|
+|Number|Function|Remarks|
 |:---:|:---:|:---:|
-|5|relay|active high|
-|16|setup mode button|active low|
 |2|status LED|active low|
+|5|relay|active high|
+|16|push button|active low|
 
 #### Ports
 
-|Id|Type|Description|
-|:---:|:---:|:---:|
-|`push_button`|boolean|on/off button, setup button|
-|`led`|boolean|on/off LED|
-|`relay`|boolean|AC relay|
-|`usb_relay`|boolean|USB relay|
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`led`|boolean|on/off LED|||
+|`relay`|boolean|AC relay|||
+|`usb_relay`|boolean|USB relay|||
 
 
 ## Installation

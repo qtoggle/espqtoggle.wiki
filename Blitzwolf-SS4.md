@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
  * [Next Steps](#next-steps)
  
@@ -19,19 +21,31 @@
 
 By default, it runs Tuya proprietary firmware.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output1`|power output 1 control|5|high|
-|`power_output2`|power output 2 control|12|high|
-|`button`|on-off/reset button|13|low|
-|*not exposed*|Wi-Fi led|4|low|
+Provisioning configuration name: [`espqtoggle/blitzwolf/ss4`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/ss4.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|4|status LED|active low|
+|5|relay 1|active high|
+|12|relay 2|active high|
+|13|push button|active low|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay1`|boolean|AC relay 1|||
+|`relay2`|boolean|AC relay 2|||
 
 
 ## Installation

@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
  * [Next Steps](#next-steps)
  
@@ -16,30 +18,46 @@
 #### Description
 
 [Blitzwolf SHP8](https://www.blitzwolf.com/3680W-EU-Wifi-Smart-In-wall-Socket-p-354.html?utm_source=google&utm_medium=cpc_ods&utm_content=arvin&utm_campaign=arvin-bw-sds-b-usukge&utm_design=32&ad_id=379958128070) is an in-wall smart outlet, featuring:
-
  * one remotely controllable socket
  * power metering
 
 By default, it runs Tuya proprietary firmware.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output`|power output control|14|high|
-|`button`|on-off/reset button|3|low|
-|`active_power`|active power consumption| | |
-|`apparent_power`|apparent power consumption| | |
-|`power_factor`|power factor| | |
-|`energy`|consumed energy| | |
-|`voltage`|voltage| | |
-|`current`|current| | |
-|*not exposed*|Wi-Fi led|13|low|
+Provisioning configuration name: [`espqtoggle/blitzwolf/shp8`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/shp8.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|3|push button|active low|
+|4|BL0937 CF||
+|5|BL0937 CF1||
+|12|BL0937 SEL||
+|13|status LED|active low|
+|14|relay|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay`|boolean|AC relay|||
+|`active_power`|number|active power|W|needs calibration|
+|`energy`|number|energy|Wh|needs calibration|
+|`current`|number|current|A|needs calibration|
+|`voltage`|number|voltage|V|needs calibration|
+|`power_calib`|number|power & energy calibration factor|||
+|`voltage_calib`|number|voltage calibration factor|||
+|`current_calib`|number|current calibration factor|||
+|`apparent_power`|number|apparent power|VA||
+|`power_factor`|number|power factor|0..100 %||
 
 
 ## Installation
