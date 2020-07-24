@@ -29,7 +29,9 @@ Following models are available:
 
 #### Configuration
 
-Provisioning configuration name: [`espqtoggle/blitzwolf/shp10`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/shp10.json).
+Provisioning configuration names:
+ * [`espqtoggle/blitzwolf/shp10`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/shp10.json)
+ * [`espqtoggle/blitzwolf/shp10/pm`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/shp10/pm.json)
 
 #### Flash Parameters
 
