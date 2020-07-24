@@ -28,7 +28,10 @@ Following models are available:
 
 #### Configuration
 
-Provisioning configuration name: [`espqtoggle/blitzwolf/ss3`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/ss3.json).
+Provisioning configuration nameS:
+ * [`espqtoggle/blitzwolf/ss3/1-channel`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/ss3/1-channel.json).
+ * [`espqtoggle/blitzwolf/ss3/2-channel`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/ss3/2-channel.json).
+ * [`espqtoggle/blitzwolf/ss3/3-channel`](https://provisioning.qtoggle.io/config/espqtoggle/blitzwolf/ss3/3-channel.json).
 
 #### Flash Parameters
 
