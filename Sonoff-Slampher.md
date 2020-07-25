@@ -37,8 +37,8 @@ Provisioning configuration name: [`espqtoggle/sonoff/slampher`](https://provisio
 |Number|Function|Remarks|
 |:---:|:---:|:---:|
 |0|push button|active low|
-|13|status LED|active low|
 |12|relay|active high|
+|13|status LED|active low|
 
 #### Ports
 

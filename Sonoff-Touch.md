@@ -1,9 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -22,10 +23,7 @@
 
 By default, it runs Sonoff proprietary firmware.
 
-#### Available Models
-
 There appears to be a large number of Sonoff Touch models with inconsistent naming. However there are some criteria that may help classifying them:
-
  * wall switch standard:
      * EU
      * UK
@@ -41,22 +39,41 @@ There appears to be a large number of Sonoff Touch models with inconsistent nami
      * black
      * white
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`light1`|light 1 control|12|high|
-|`light2`|light 2 control|5|high|
-|`light3`|light 3 control|4|high|
-|`switch1`|touch switch 1/reset button|0|low|
-|`switch2`|touch switch 2|9|low|
-|`switch3`|touch switch 3|10|low|
-|*not exposed*|Wi-Fi led|13|low|
+Provisioning configuration names:
+ * [`espqtoggle/sonoff/touch/1-channel`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/touch/1-channel.json)
+ * [`espqtoggle/sonoff/touch/2-channel`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/touch/2-channel.json)
+ * [`espqtoggle/sonoff/touch/3-channel`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/touch/3-channel.json)
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|push button 1|active low|
+|4|relay 3|active high|
+|5|relay 2|active high|
+|9|push button 2|active low|
+|10|push button 3|active low|
+|12|relay 1|active high|
+|13|status LED|active low|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button1`|boolean|on/off button 1, setup button|||
+|`push_button2`|boolean|on/off button 2||only models with 2 and 3 channels|
+|`push_button3`|boolean|on/off button 3||only models with 3 channels|
+|`relay1`|boolean|relay 1|||
+|`relay2`|boolean|relay 2||only models with 2 and 3 channels|
+|`relay3`|boolean|relay 3|only models with 3 channels||
+|`button_held`|button_held|button held status|||
 
 
 ## Installation

@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -22,24 +24,38 @@
 Sonoff TH can be paired with the following sensor models:
  * AMS2302 (also known as DHT22), provides temperature and humidity
  * DS18B20 (also known as Dallas 1-wire sensor) provides temperature
- * Si7021 provides temperature and humidity
+ * Si7021 provides temperature and humidity (not currently supported by espQToggle)
 
 By default, it runs Sonoff proprietary firmware.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output`|power output control|12|high|
-|`button`|on-off/reset button|0|low|
-|`dht_temperature`|DHT sensor temperature| | |
-|`dht_humidity`|DHT sensor humidity| | |
-|`dallas_temperature`|Dallas 1-Wire sensor temperature| | |
+Provisioning configuration names:
+ * [`espqtoggle/sonoff/th/am2302`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/th/am2302.json).
+ * [`espqtoggle/sonoff/th/ds18b20`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/th/ds18b20.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|push button|active low|
+|12|relay|active high|
+|13|status LED|active low|
+|14|temperature/humidity sensor||
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay`|boolean|relay|||
+|`temperature`|number|temperature|&deg;C||
+|`humidity`|number|humidity|0..100 %|only AMS2302 model|
 
 
 ## Installation

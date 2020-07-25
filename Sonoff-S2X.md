@@ -43,8 +43,8 @@ Provisioning configuration name: [`espqtoggle/sonoff/s2x`](https://provisioning.
 |Number|Function|Remarks|
 |:---:|:---:|:---:|
 |0|push button|active low|
-|13|status LED|active low|
 |12|relay|active high|
+|13|status LED|active low|
 
 #### Ports
 

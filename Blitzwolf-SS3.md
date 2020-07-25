@@ -21,7 +21,7 @@
 
 By default, it runs Tuya proprietary firmware.
 
-Following models are available:
+The following models are available:
  * 1 channel
  * 2 channels
  * 3 channels
