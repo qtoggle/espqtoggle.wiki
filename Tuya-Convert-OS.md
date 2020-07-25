@@ -59,7 +59,7 @@ You could temporarily repurpose a Raspberry Pi board for Tuya conversion, as onc
 
 10. In the Tuya Convert OS user interface, press the *Flash Firmware* button and select the *URL* option.
 
-11. Go to the [latest release](https://github.com/qtoggle/espqtoggle/releases/latest) page and copy the link to the `firmware.bin` file corresponding to your device. Paste it into the URL input box from previous step. **Make sure you choose the correct firmware**. Flashing the wrong firmware may brick your device!
+11. Go to the [latest release](https://github.com/qtoggle/espqtoggle/releases/latest) page and copy the link to the `firmware.bin` file corresponding to your device. Look for your device model on the [[Supported Devices]] page and make note of its *flash parameters*; use them to identify the `firmware.bin` you should be flashing. Paste the link into the URL input box from previous step. **Make sure you choose the correct firmware**. Flashing the wrong firmware may brick your device!
 
 12. In the Tuya Convert OS user interface, leave the flash parameters as they are (they should be automatically detected) and press the *Start Flash* button. Wait until flashing completes. It should take less than a minute. In case of error, see [Troubleshooting](#troubleshooting).
 

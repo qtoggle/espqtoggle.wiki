@@ -34,7 +34,7 @@ If you want to read more on firmware images, see [Firmware Image Format](https:/
 ESP8266/ESP8285 chips can be booted in two modes:
 
  * In *normal execution mode*, the installed firmware is started and runs as programmed.
- * In *bootloader mode*, also known as *flashing mode*, the flash memory can be read and written using a serial connection.
+ * In *bootloader mode*, also known as *flashing mode* or *UART/serial mode*, the flash memory can be read and written using a serial connection.
  
 For flashing purposes, we are looking to boot the ESP into *bootloader mode*.
 
@@ -50,7 +50,7 @@ The actual flashing is done using a a [[USB-to-serial adapter|USB-To-Serial-Adap
 
 While the initial serial baud rate at which the bootloader will talk to your laptop is `74880`, the flashing baud rate can be set to higher values. With `115200` you'll be on the slow but safe side, while with `921600` the flashing may fail. `460800` is usually a good choice.
 
-An ESP device has a specific *flash mode* (i.e. the way in which the flash memory is connected to the chip) and *flash frequency*. Dedicated device pages on this wiki indicate the flash mode and flash frequency for each supported device. When flashing, you need to identify and specify these values correctly, or the device won't boot.
+An ESP device has a specific *flash mode* (i.e. the way in which the flash memory is connected to the chip) and *flash frequency*; these are known as *flash parameters*. Dedicated device pages on this wiki indicate the flash parameters of each supported device. When flashing, you need to identify and specify these values correctly, or the device won't boot.
 
 
 ## Requirements
@@ -104,8 +104,8 @@ The flashing process should take between 30 seconds and two minutes, depending o
 ## Procedure
 
 1. :warning: **Do not power the device from mains while flashing! Do not connect it to AC at all during this procedure!**
-2. Go to the [latest release](https://github.com/qtoggle/espqtoggle/releases/latest) page and download the `firmware.bin` file corresponding to your device. **Make sure you choose the correct firmware**. Flashing the wrong firmware may brick your device!
-3. In the wiki page dedicated to your device, make note of the *Flash Parameters* (flash mode and frequency). You'll need to supply them to the flashing tool.
+2. In the wiki page dedicated to your device, make note of the *Flash Parameters* (flash mode and frequency). You'll need to supply them to the flashing tool.
+3. Go to the [latest release](https://github.com/qtoggle/espqtoggle/releases/latest) page and download the `firmware.bin` file corresponding to your device flash parameters. Your flashing tool will probably override the flash parameters embedded into the firmware file so you could probably download any of the firmware variant, anyway.
 4. Ensure the [[USB-to-serial adapter|USB-To-Serial-Adapter]] is properly connected.
 5. Ensure your device is booted in *bootloader mode* (the device wiki page will tell you how to do it).
 6. Pass the required parameters to the flashing tool. Parameters include serial port, baud rate, full path to firmware file, flash mode and optionally flash frequency.
