@@ -49,7 +49,7 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/shp5`](https://provision
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
 |`led`|boolean|on/off LED|||
-|`relay`|boolean|AC relay|||
+|`relay`|boolean|relay|||
 |`usb_relay`|boolean|USB relay|||
 
 

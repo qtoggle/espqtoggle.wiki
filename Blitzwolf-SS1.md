@@ -43,7 +43,7 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/ss1`](https://provisioni
 |Id|Type|Description|Range/Unit|Remarks|
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
-|`relay`|boolean|AC relay|||
+|`relay`|boolean|relay|||
 
 
 ## Installation

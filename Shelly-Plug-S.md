@@ -52,7 +52,7 @@ Provisioning configuration names: [`espqtoggle/shelly/plug-s`](https://provision
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
 |`led`|boolean|on/off LED|||
-|`relay`|boolean|AC relay|||
+|`relay`|boolean|relay|||
 |`active_power`|number|active power|W|needs calibration|
 |`energy`|number|energy|Wh|needs calibration|
 |`current`|number|current|A|needs calibration|

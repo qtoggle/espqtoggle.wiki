@@ -48,8 +48,8 @@ Provisioning configuration name: [`espqtoggle/shelly/2.5`](https://provisioning.
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button1`|boolean|on/off button 1, setup button|||
 |`push_button2`|boolean|on/off button 2|||
-|`relay1`|boolean|AC relay 1|||
-|`relay2`|boolean|AC relay 2|||
+|`relay1`|boolean|relay 1|||
+|`relay2`|boolean|relay 2|||
 |`button_held`|button_held|button held status|||
 
 

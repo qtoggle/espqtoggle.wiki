@@ -48,7 +48,7 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/shp8`](https://provision
 |Id|Type|Description|Range/Unit|Remarks|
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
-|`relay`|boolean|AC relay|||
+|`relay`|boolean|relay|||
 |`active_power`|number|active power|W|needs calibration|
 |`energy`|number|energy|Wh|needs calibration|
 |`current`|number|current|A|needs calibration|

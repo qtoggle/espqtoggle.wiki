@@ -57,9 +57,9 @@ Provisioning configuration names:
 |`push_button1`|boolean|on/off button 1, setup button|||
 |`push_button2`|boolean|on/off button 2||only models with 2 and 3 channels|
 |`push_button3`|boolean|on/off button 3||only models with 3 channels|
-|`relay1`|boolean|AC relay 1|||
-|`relay2`|boolean|AC relay 2||only models with 2 and 3 channels|
-|`relay3`|boolean|AC relay 3|only models with 3 channels||
+|`relay1`|boolean|relay 1|||
+|`relay2`|boolean|relay 2||only models with 2 and 3 channels|
+|`relay3`|boolean|relay 3|only models with 3 channels||
 |`button_held`|button_held|button held status|||
 
 

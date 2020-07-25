@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -21,17 +23,29 @@
 
 By default, it runs Sonoff proprietary firmware.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output`|power output control|12|high|
-|`button`|on-off/reset button|0|low|
+Provisioning configuration name: [`espqtoggle/sonoff/slampher`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/slampher.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|push button|active low|
+|13|status LED|active low|
+|12|relay|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay`|boolean|relay|||
 
 
 ## Installation

@@ -55,8 +55,8 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/shp7`](https://provision
 |`push_button2`|boolean|on/off button 2|||
 |`led1`|boolean|on/off LED 1|||
 |`led2`|boolean|on/off LED 2|||
-|`relay1`|boolean|AC relay 1|||
-|`relay2`|boolean|AC relay 2|||
+|`relay1`|boolean|relay 1|||
+|`relay2`|boolean|relay 2|||
 |`active_power`|number|active power|W|needs calibration|
 |`energy`|number|energy|Wh|needs calibration|
 |`current`|number|current|A|needs calibration|

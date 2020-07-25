@@ -55,7 +55,7 @@ Provisioning configuration names:
 |Id|Type|Description|Range/Unit|Remarks|
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
-|`relay`|boolean|AC relay|||
+|`relay`|boolean|relay|||
 |`active_power`|number|active power|W|only PM model, needs calibration|
 |`energy`|number|energy|Wh|only PM model, needs calibration|
 |`button_held`|button_held|button held status|||

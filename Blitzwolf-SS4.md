@@ -44,8 +44,8 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/ss4`](https://provisioni
 |Id|Type|Description|Range/Unit|Remarks|
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
-|`relay1`|boolean|AC relay 1|||
-|`relay2`|boolean|AC relay 2|||
+|`relay1`|boolean|relay 1|||
+|`relay2`|boolean|relay 2|||
 
 
 ## Installation

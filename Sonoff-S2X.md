@@ -1,9 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -22,25 +23,35 @@
 
 By default, they run Sonoff proprietary firmware.
 
-#### Available Models
-
+The following models are available:
  * S20
  * S26
 
 There aren't any significant technical differences between the two models.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output`|power output control|12|high|
-|`button`|on-off/reset button|0|low|
-|*not exposed*|Wi-Fi led|13|low|
+Provisioning configuration name: [`espqtoggle/sonoff/s2x`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/s2x.json).
 
 #### Flash Parameters
 
  * flash mode: QIO
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|push button|active low|
+|13|status LED|active low|
+|12|relay|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay`|boolean|relay|||
 
 
 ## Installation

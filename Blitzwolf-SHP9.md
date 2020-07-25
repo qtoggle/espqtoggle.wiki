@@ -48,9 +48,9 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/shp9`](https://provision
 |Id|Type|Description|Range/Unit|Remarks|
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
-|`relay1`|boolean|AC relay 1|||
-|`relay2`|boolean|AC relay 2|||
-|`relay3`|boolean|AC relay 3|||
+|`relay1`|boolean|relay 1|||
+|`relay2`|boolean|relay 2|||
+|`relay3`|boolean|relay 3|||
 |`usb_relay`|boolean|USB relay|||
 
 

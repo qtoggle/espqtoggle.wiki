@@ -29,29 +29,46 @@ The following models are available:
      * 90-250V AC power
      * relays control the L (live) AC power output
  * 4CH Pro/4CH Pro R2
-     * inputs and outputs connected through a second MCU
+     * inputs and outputs connected through a secondary MCU
      * supports interlocking, self-locking and inching operating modes
      * also supports 5-24V DC power
      * NO/NC relay outputs available
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`relay1`|relay 1 control|12|high|
-|`relay2`|relay 2 control|5|high|
-|`relay3`|relay 3 control|4|high|
-|`relay4`|relay 4 control|15|high|
-|`button1`|on-off 1/reset button|0|low|
-|`button2`|on-off 2|9|low|
-|`button3`|on-off 3|10|low|
-|`button4`|on-off 4|14|low|
-|*not exposed*|Wi-Fi led|13|low|
+Provisioning configuration name: [`espqtoggle/sonoff/4ch`](https://provisioning.qtoggle.io/config/espqtoggle/sonoff/4ch.json).
 
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|push button 1|active low|
+|4|relay 3|active high|
+|5|relay 2|active high|
+|9|push button 2|active low|
+|10|push button 3|active low|
+|12|relay 1|active high|
+|13|status LED|active low|
+|14|push button 4|active low|
+|15|relay 4|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button1`|boolean|on/off button 1, setup button|||
+|`push_button2`|boolean|on/off button 2, setup button|||
+|`push_button3`|boolean|on/off button 3, setup button|||
+|`push_button4`|boolean|on/off button 4, setup button|||
+|`relay1`|boolean|relay 1|||
+|`relay2`|boolean|relay 2|||
+|`relay3`|boolean|relay 3|||
+|`relay4`|boolean|relay 4|||
 
 
 ## Installation

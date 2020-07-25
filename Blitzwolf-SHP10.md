@@ -53,7 +53,7 @@ Provisioning configuration names:
 |Id|Type|Description|Range/Unit|Remarks|
 |:---:|:---:|:---:|:---:|:---:|
 |`push_button`|boolean|on/off button, setup button|||
-|`relay`|boolean|AC relay|||
+|`relay`|boolean|relay|||
 |`active_power`|number|active power|W|only for POA6204582 model|
 |`energy`|number|energy|Wh|only for POA6204582 model|
 |`current`|number|current|A|only for POA6204582 model|
