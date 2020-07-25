@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -27,17 +29,30 @@ Internally, it contains an HTS221 humidity & temperature sensor and a STM32L031 
 
 :warning: Please note that due to the fact that the LED is controlled by the secondary microcontroller, it won't blink while in AP mode or setup mode.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`sht_temperature`|Shelly-H&T proprietary temperature sensor| | |
-|`sht_humidity`|Shelly-H&T proprietary humidity sensor| | |
+Provisioning configuration name: [`espqtoggle/shelly/ht`](https://provisioning.qtoggle.io/config/espqtoggle/shelly/ht.json).
 
 #### Flash Parameters
 
  * flash mode: DIO
  * flash frequency: 80MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|12|HSPI MISO||
+|13|HSPI MOSI||
+|14|HSPI SCLK||
+|15|HSPI CS||
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`temperature`|number|temperature|-40..60 &deg;C||
+|`humidity`|number|humidity|0..100 %||
 
 
 ## Installation
