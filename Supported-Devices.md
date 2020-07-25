@@ -1,5 +1,5 @@
 ## LED Controllers
- * [[Arilux AL LC06]]
+ * [[Arilux AL-LC06]]
  * [[Shelly RGBW2]]
 
 ## Light Bulbs
