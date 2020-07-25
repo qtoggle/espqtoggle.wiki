@@ -1,9 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -20,8 +21,7 @@
 
 Shelly 1 is a smart Wi-Fi-operated switch. By default, it runs the Shelly proprietary firmware.
 
-#### Available Models
-
+The following models are available:
  * [Shelly 1](https://shelly.cloud/shelly1-open-source/):
      * one input
      * one output
@@ -30,20 +30,36 @@ Shelly 1 is a smart Wi-Fi-operated switch. By default, it runs the Shelly propri
      * one output
      * power & energy metering
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output`|power output control|15|high|
-|`button`|on-off/reset button|4|low|
-|`active_power`|active power consumption| | |
-|`energy`|consumed energy| | |
-|*not exposed*|Wi-Fi led|0|low|
+Provisioning configuration names:
+ * [`espqtoggle/shelly/1`](https://provisioning.qtoggle.io/config/espqtoggle/shelly/1.json).
+ * [`espqtoggle/shelly/1/pm`](https://provisioning.qtoggle.io/config/espqtoggle/shelly/1/pm.json).
 
 #### Flash Parameters
 
  * flash mode: DIO
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|status LED|active low|
+|4|push button|active low|
+|5|BL0937 CF|only PM model|
+|15|relay|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay`|boolean|AC relay|||
+|`active_power`|number|active power|W|only PM model, needs calibration|
+|`energy`|number|energy|Wh|only PM model, needs calibration|
+|`button_held`|button_held|button held status|||
+|`power_calib`|number|power & energy calibration factor||only PM model|
 
 
 ## Installation
