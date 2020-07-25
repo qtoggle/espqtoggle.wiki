@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -21,10 +23,34 @@
 
 There is no power management support in the current espQToggle firmware.
 
+#### Configuration
+
+Provisioning configuration name: [`espqtoggle/shelly/2.5`](https://provisioning.qtoggle.io/config/espqtoggle/shelly/2.5.json).
+
 #### Flash Parameters
 
  * flash mode: DIO
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|status LED|active low|
+|4|relay 1|active high|
+|5|push button 2|active low|
+|13|push button 1|active low|
+|15|relay 2|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button1`|boolean|on/off button 1, setup button|||
+|`push_button2`|boolean|on/off button 2|||
+|`relay1`|boolean|AC relay 1|||
+|`relay2`|boolean|AC relay 2|||
+|`button_held`|button_held|button held status|||
 
 
 ## Installation
