@@ -2,11 +2,17 @@
  * [[Arilux AL LC06]]
  * [[Shelly RGBW2]]
 
+## Light Bulbs
+ * [[Blitzwolf LT21]]
+ * [[Blitzwolf LT27]]
+
+## Light Bulb Sockets
+ * [[Sonoff Slampher]]
+
 ## Light Switches
  * [[Blitzwolf SS3]]
  * [[Shelly 1]]
  * [[Shelly 2.5]]
- * [[Sonoff Slampher]]
  * [[Sonoff Touch]]
 
 ## Powermeters
