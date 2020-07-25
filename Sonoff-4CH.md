@@ -1,9 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -22,8 +23,7 @@
 
 By default, they run Sonoff proprietary firmware.
 
-#### Available Models
-
+The following models are available:
  * 4CH/4CH R2
      * button inputs and relay outputs directly connected to ESP GPIOs
      * 90-250V AC power
