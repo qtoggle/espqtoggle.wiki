@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -19,21 +21,36 @@
 
 [Shelly RGBW2](https://shelly.cloud/wifi-smart-shelly-rgbw-2/) is a smart Wi-Fi-operated LED strip controller. By default, it runs the Shelly proprietary firmware.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`red_value`|red PWM percent|12|pwm|
-|`green_value`|green PWM percent|15|pwm|
-|`blue_value`|blue PWM percent|14|pwm|
-|`white_value`|white PWM percent|4|pwm|
-|`button`|on-off/reset button|13|low|
-|*not exposed*|Wi-Fi led|2|low|
+Provisioning configuration name: [`espqtoggle/shelly/rgbw2`](https://provisioning.qtoggle.io/config/espqtoggle/shelly/rgbw2.json).
 
 #### Flash Parameters
 
  * flash mode: DIO
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|2|status LED|active low|
+|13|push button|active low|
+|12|red PWM||
+|15|red PWM||
+|14|blue PWM||
+|4|white PWM||
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|setup button|||
+|`pwm_freq`|number|PWM frequency|0..50000 Hz||
+|`red_value`|number|red percent|0..100 %||
+|`green_value`|number|green percent|0..100 %||
+|`blue_value`|number|blue percent|0..100 %||
+|`white_value`|number|white percent|0..100 %||
 
 
 ## Installation
