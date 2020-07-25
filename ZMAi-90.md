@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Ports](#ports)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
  * [Next Steps](#next-steps)
  
@@ -19,26 +21,39 @@
 
 By default, it runs Tuya proprietary firmware.
 
-#### Ports
+#### Configuration
 
-|Id|Description|GPIO|Active|
-|:---:|:---:|:---:|:---:|
-|`power_output`|power output control|12|high|
-|`button`|reset button|13|low|
-|`energy`|V9821 energy| | |
-|`voltage`|V9821 voltage| | |
-|`current`|V9821 current| | |
-|`frequency`|V9821 frequency| | |
-|`active_power`|V9821 active power| | |
-|`reactive_power`|V9821 reactive power| | |
-|`apparent_power`|V9821 apparent power| | |
-|`power_factor`|V9821 power factor| | |
-|*not exposed*|Wi-Fi led|4|low|
+Provisioning configuration name: [`espqtoggle/ifreeq/zmai-90`](https://provisioning.qtoggle.io/config/espqtoggle/ifreeq/zmai-90.json)
 
 #### Flash Parameters
 
  * flash mode: DIO
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|1|V9821 RX||
+|3|V9821 TX||
+|4|status LED|active low|
+|12|latching relay|active high|
+|13|push button|active low|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`relay`|boolean|relay|||
+|`active_power`|number|active power|W||
+|`reactive_power`|number|reactive power|VAR||
+|`apparent_power`|number|apparent power|VA||
+|`power_factor`|number|power factor|0..100 %||
+|`energy`|number|energy|Wh||
+|`voltage`|number|voltage|V||
+|`current`|number|current|A||
+|`frequency`|number|frequency|Hz||
 
 
 ## Installation
