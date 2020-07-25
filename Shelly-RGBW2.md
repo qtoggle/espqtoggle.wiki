@@ -10,8 +10,8 @@
      * [Procedure](#procedure)
  * [Next Steps](#next-steps)
  
----
 
+---
 
 ## Device
 
@@ -37,7 +37,7 @@ Provisioning configuration name: [`espqtoggle/shelly/rgbw2`](https://provisionin
 |2|status LED|active low|
 |13|push button|active low|
 |12|red PWM||
-|15|red PWM||
+|15|green PWM||
 |14|blue PWM||
 |4|white PWM||
 

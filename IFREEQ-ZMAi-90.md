@@ -13,7 +13,7 @@
 
 ## Device
 
-![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/zmai-90/zmai-90.jpg)
+![](https://github.com/qtoggle/espqtoggle/wiki/images/devices/ifreeq-zmai-90/ifreeq-zmai-90.jpg)
 
 #### Description
 
