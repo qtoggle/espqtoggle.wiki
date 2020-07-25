@@ -1,8 +1,10 @@
 
  * [Device](#device)
      * [Description](#description)
-     * [Available Models](#available-models)
+     * [Configuration](#configuration)
      * [Flash Parameters](#flash-parameters)
+     * [Pins](#pins)
+     * [Ports](#ports)
  * [Installation](#installation)
      * [Requirements](#requirements)
      * [Procedure](#procedure)
@@ -22,10 +24,44 @@
  * one remotely controllable socket
  * power metering
 
+#### Configuration
+
+Provisioning configuration names: [`espqtoggle/shelly/plug-s`](https://provisioning.qtoggle.io/config/espqtoggle/shelly/plug-s.json).
+
 #### Flash Parameters
 
  * flash mode: DOUT
  * flash frequency: 40MHz
+
+#### Pins
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|0|on/off LED|active low|
+|2|status LED|active low|
+|4|BL0937 CF1||
+|5|BL0937 CF||
+|12|BL0937 SEL||
+|13|push button|active low|
+|14|BL0937 CF1||
+|15|relay|active high|
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`push_button`|boolean|on/off button, setup button|||
+|`led`|boolean|on/off LED|||
+|`relay`|boolean|AC relay|||
+|`active_power`|number|active power|W|needs calibration|
+|`energy`|number|energy|Wh|needs calibration|
+|`current`|number|current|A|needs calibration|
+|`voltage`|number|voltage|V|needs calibration|
+|`power_calib`|number|power & energy calibration factor|||
+|`voltage_calib`|number|voltage calibration factor|||
+|`current_calib`|number|current calibration factor|||
+|`apparent_power`|number|apparent power|VA||
+|`power_factor`|number|power factor|0..100 %||
 
 
 ## Installation
