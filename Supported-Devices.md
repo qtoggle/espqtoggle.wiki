@@ -10,7 +10,7 @@
  * [[Sonoff Touch]]
 
 ## Powermeters
- * [[ZMAi 90]]
+ * [[IFREEQ ZMAi 90]]
 
 ## Relay Boards & Switches
  * [[Sonoff 4CH]]
