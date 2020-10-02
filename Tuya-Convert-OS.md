@@ -10,7 +10,7 @@
 
 ## Sad Note
 
-Starting from versions around mid 2020, Tuya firmware can no longer be upgraded using the method described in this document. You'll need to disassemble your device and use the [[USB To Serial Adapter]] method to flash the espQToggle firmware.
+:disappointed: Starting from versions around mid 2020, Tuya firmware can no longer be upgraded using the method described in this document. You'll need to disassemble your device and use the [[USB To Serial Adapter]] method to flash the espQToggle firmware.
 
 ## About
 
