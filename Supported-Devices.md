@@ -39,4 +39,4 @@
 
 ## Thermostats
 
- * [[Tuya ME81H]]
+ * [[Beca ME81H]]
