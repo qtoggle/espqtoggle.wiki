@@ -32,6 +32,8 @@ Provisioning configuration name: [`espqtoggle/ifreeq/zmai-90`](https://provision
 
 #### Pins
 
+##### 1st Generation
+
 |Number|Function|Remarks|
 |:---:|:---:|:---:|
 |1|V9821 RX||
@@ -54,6 +56,26 @@ Provisioning configuration name: [`espqtoggle/ifreeq/zmai-90`](https://provision
 |`voltage`|number|voltage|V||
 |`current`|number|current|A||
 |`frequency`|number|frequency|Hz||
+
+##### 2nd Generation
+
+|Number|Function|Remarks|
+|:---:|:---:|:---:|
+|1|V9821 RX||
+|3|V9821 TX||
+
+#### Ports
+
+|Id|Type|Description|Range/Unit|Remarks|
+|:---:|:---:|:---:|:---:|:---:|
+|`relay`|boolean|relay|||
+|`active_power`|number|active power|W||
+|`reactive_power`|number|reactive power|VAR||
+|`apparent_power`|number|apparent power|VA||
+|`power_factor`|number|power factor|0..100 %||
+|`energy`|number|energy|kWh||
+|`voltage`|number|voltage|V||
+|`current`|number|current|mA||
 
 
 ## Installation
