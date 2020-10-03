@@ -12,6 +12,7 @@
      * [BL0940](#bl0940)
      * [Shelly H&T](#shelly-ht)
      * [V9821](#v9821)
+     * [Tuya MCU](#tuya-mcu)
 
 
 ---
@@ -30,7 +31,6 @@ In addition to peripherals, see [[System Configuration]] for details on how to c
 ## Peripheral Internals
 
 Each peripheral has the following properties:
-
  * `type`: a number indicating the peripheral type (see [Available Peripheral Types](#available-peripheral-types))
  * `flags`: a 32-bit integer used as bit flags, whose meaning are specific to each peripheral type
  * `params`: 56 bytes worth of data that is to be interpreted as indicated by each peripheral type (see below)
@@ -391,3 +391,52 @@ V9821 powermeter chip.
 |5|number|no|current|A||
 |6|number|no|voltage|V||
 |7|number|no|frequency|Hz||
+
+
+### Tuya MCU
+
+#### Type: 10
+
+#### Description
+
+Tuya MCU serial protocol, as described [here](https://developer.tuya.com/en/docs/iot/device-development/access-mode-mcu/wifi-general-solution/software-reference-wifi/tuya-cloud-universal-serial-port-access-protocol).
+
+#### Flags
+
+|Position|Description|
+|:-:|:-:|
+|0|force coordinated setup|
+
+#### Parameters
+
+First 8 bytes are organized as follows:
+|Byte|Description|
+|:-:|:-:|
+|0|polling interval (seconds); 0 disables polling|
+
+Following 48 bytes are organized as a list of DP (data point) details; for each DP, a port will be allocated, according to given details. Details are structured as follows:
+
+|Byte|Description|
+|:-:|:-:|
+|0|DP ID|
+|1|reserved|
+|2-3|16-bit DP flags (see below)|
+
+The list of details ends at first DP ID set to `0`.
+
+The following DP flags are defined:
+
+|Bit|Description|
+|:-:|:-:|
+|0-3|port type (see below)|
+|4|writable|
+
+The following DP types are defined:
+
+|Type|Description|
+|:-:|:-:|
+|0|raw|
+|1|boolean|
+|2|number|
+|3|string|
+|4|enumeration|
