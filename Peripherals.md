@@ -421,6 +421,7 @@ Following 48 bytes are organized as a list of DP (data point) details; for each 
 |0|DP ID|
 |1|reserved|
 |2-3|16-bit DP flags (see below)|
+|4-...|depends on flags|
 
 The list of details ends at first DP ID set to `0`.
 
@@ -430,6 +431,10 @@ The following DP flags are defined:
 |:-:|:-:|
 |0-3|port type (see below)|
 |4|writable|
+|5|reserved|
+|6|reserved|
+|7|reserved|
+|8|map enum to boolean (extra 2 bytes indicate false and true values)|
 
 The following DP types are defined:
 
