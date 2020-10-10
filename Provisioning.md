@@ -19,6 +19,7 @@ When it comes to an espQToggle device, the provisioning mechanism represents the
  * [Device Attributes](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#patch-device)
  * [Port Attributes](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#patch-portsid)
  * [Webooks](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#webhooks) (currently not supported)
+ * [Reverse API Calls](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#the-reverse-api-calls-mechanism) (currently not supported)
 
 Provisioning can be done in two ways:
 
