@@ -48,6 +48,8 @@ Manual provisioning makes sense in the following cases:
 
 A provisioning file is in fact a JSON file containing a dictionary with keys and associated configuration for all the aspects that should be covered by the file. All elements in the root dictionary (including `version`) are optional. Configuration corresponding to missing ones will be left untouched.
 
+The file format has been designed to match the [qToggle API](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#backup--restore) recommendations for backup files.
+
 Here's the general format of a provisioning file:
 
     {
@@ -55,7 +57,9 @@ Here's the general format of a provisioning file:
         "peripherals": [...],
         "system": {...},
         "device": {...},
-        "ports": [...]
+        "ports": [...],
+        "webhooks": {...},
+        "reverse": {...}
     }
 
  * `version`: a number that represents the version of the provisioning file (increased at each change)
@@ -63,6 +67,8 @@ Here's the general format of a provisioning file:
  * `system`: the [[system configuration]]
  * `device`: attributes to be set on the device (see [Device](#device))
  * `ports`: a list of ports with their attributes (see [Ports](#ports))
+ * `webhooks`: webhooks parameters (currently not supported)
+ * `reverse`: reverse parameters (currently not supported)
 
 #### Device
 
@@ -75,7 +81,7 @@ Any attributes specified in this dictionary will be used to update the device at
 Each element in the list of ports is a dictionary with port attributes. Normally, any attribute specified in the dictionary will be used to update the attribute of the corresponding port. However, there are some important remarks:
  * the `id` attribute must be present, so that the port can be identified
  * if the `virtual` attribute is present, the port will be created using details supplied in the remaining attributes (it will be deleted first, if already exists)
- * non-modifiable attributes must not be specified (unless `virtual` is true and attributes such as `type` are required)
+ * non-modifiable attributes will be silently ignored (unless `virtual` is true and attributes such as `type` are required)
  * existing ports that are not found in the list will be left untouched
 
 
