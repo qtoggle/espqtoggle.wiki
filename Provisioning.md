@@ -49,6 +49,7 @@ Manual provisioning makes sense in the following cases:
 
 While one could use the provisioning endpoints to backup and restore a device, there are a few differences from the backup & restore mechanism described by the [qToggle API](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#backup--restore):
  * the device name and display name won't be overwritten
+ * the Wi-Fi and IP attributes won't be overwritten
  * ports will not be reset to their initial state, but rather simply updated using supplied attributes
 
 
