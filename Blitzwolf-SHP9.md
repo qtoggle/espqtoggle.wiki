@@ -37,11 +37,11 @@ Provisioning configuration name: [`espqtoggle/blitzwolf/shp9`](https://provision
 |Number|Function|Remarks|
 |:---:|:---:|:---:|
 |0|status LED|active low|
-|12|relay 1|active high|
-|14|relay 2|active high|
 |5|relay 3|active high|
-|15|USB relay|active high|
+|12|relay 1|active high|
 |13|push button|active low|
+|14|relay 2|active high|
+|15|USB relay|active high|
 
 #### Ports
 

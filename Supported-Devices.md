@@ -30,6 +30,7 @@
  * [[Blitzwolf SHP8]]
  * [[Blitzwolf SHP9]]
  * [[Blitzwolf SHP10]]
+ * [[Blitzwolf SHP14]]
  * [[Shelly Plug S]]
  * [[Sonoff S2X]]
 
