@@ -406,6 +406,9 @@ Tuya MCU serial protocol, as described [here](https://developer.tuya.com/en/docs
 |Position|Description|
 |:-:|:-:|
 |0|force coordinated setup|
+|1|restore default port values when entering setup mode|
+|2|restore default port values when exiting setup mode|
+|3|don't restore default port values when setup mode source is internal|
 
 #### Parameters
 
@@ -431,8 +434,8 @@ The following DP flags are defined:
 |:-:|:-:|
 |0-3|port type (see below)|
 |4|writable|
-|5|reserved|
-|6|reserved|
+|5|has default value (extra 4 bytes indicate signed 32-bit value, for numeric ports)|
+|6|default boolean value|
 |7|reserved|
 |8|map enum to boolean (extra 2 bytes indicate false and true values)|
 
