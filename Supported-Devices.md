@@ -11,6 +11,7 @@
 
 ## Light Switches
  * [[Blitzwolf SS3]]
+ * [[DS-102]]
  * [[Shelly 1]]
  * [[Shelly 2.5]]
  * [[Sonoff Touch]]
