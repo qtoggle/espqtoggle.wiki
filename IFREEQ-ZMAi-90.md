@@ -61,8 +61,8 @@ Provisioning configuration name: [`espqtoggle/ifreeq/zmai-90`](https://provision
 
 |Number|Function|Remarks|
 |:---:|:---:|:---:|
-|1|V9821 RX||
-|3|V9821 TX||
+|1|MCU RX||
+|3|MCU TX||
 
 #### Ports
 
