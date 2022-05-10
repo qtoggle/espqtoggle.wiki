@@ -409,7 +409,7 @@ Tuya MCU serial protocol, as described [here](https://developer.tuya.com/en/docs
 |1|restore default port values when entering setup mode|
 |2|restore default port values when exiting setup mode|
 |3|don't restore default port values when setup mode source is internal|
-|4|use UART1 instead of UART0|
+|4|use alternate UART pins (GPIO13, GPIO15)|
 
 #### Parameters
 
