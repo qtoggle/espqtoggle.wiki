@@ -16,17 +16,17 @@
 When it comes to an espQToggle device, the provisioning mechanism represents the process of setting up the following aspects of the device:
  * [[Peripherals]]
  * [[System Configuration]]
- * [Virtual Ports](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#virtual-ports)
- * [Device Attributes](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#patch-device)
- * [Port Attributes](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#patch-portsid)
- * [Webooks](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#webhooks) (currently not supported)
- * [Reverse API Calls](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#the-reverse-api-calls-mechanism) (currently not supported)
+ * [Virtual Ports](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#virtual-ports)
+ * [Device Attributes](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#patch-device)
+ * [Port Attributes](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#patch-portsid)
+ * [Webooks](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#webhooks) (currently not supported)
+ * [Reverse API Calls](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#the-reverse-api-calls-mechanism) (currently not supported)
 
 Provisioning can be done in two ways:
 
 #### Automatic Provisioning
 
-Device will automatically attempt to fetch provisioning information based on the [`config_name`](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#config_name) attribute. At every boot, it will try to download the following file:
+Device will automatically attempt to fetch provisioning information based on the [`config_name`](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#config_name) attribute. At every boot, it will try to download the following file:
 
     http://provisioning.qtoggle.io/config/espqtoggle/{config_name}.json
 
@@ -47,7 +47,7 @@ Manual provisioning makes sense in the following cases:
 
 #### Backup & Restore
 
-While one could use the provisioning endpoints to backup and restore a device, there are a few differences from the backup & restore mechanism described by the [qToggle API](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#backup--restore):
+While one could use the provisioning endpoints to backup and restore a device, there are a few differences from the backup & restore mechanism described by the [qToggle API](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#backup--restore):
  * the device name and display name won't be overwritten
  * the Wi-Fi and IP attributes won't be overwritten
  * ports will not be reset to their initial state, but rather simply updated using supplied attributes
@@ -57,7 +57,7 @@ While one could use the provisioning endpoints to backup and restore a device, t
 
 A provisioning file is in fact a JSON file containing a dictionary with keys and associated configuration for all the aspects that should be covered by the file. All elements in the root dictionary (including `version`) are optional. Configuration corresponding to missing ones will be left untouched.
 
-The file format has been designed to match the [qToggle API](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.0#backup--restore) recommendations for backup files.
+The file format has been designed to match the [qToggle API](https://github.com/qtoggle/docs/wiki/The-qToggle-API-1.1#backup--restore) recommendations for backup files.
 
 Here's the general format of a provisioning file:
 
