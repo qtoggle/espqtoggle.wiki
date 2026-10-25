@@ -45,7 +45,6 @@ Provisioning configuration name: [`espqtoggle/hiking/dds238-2-wifi`](https://pro
 |:---:|:---:|:---:|:---:|:---:|
 |`relay`|boolean|relay|||
 |`active_power`|number|active power|W||
-|`reactive_power`|number|reactive power|VAR||
 |`apparent_power`|number|apparent power|VA||
 |`power_factor`|number|power factor|0..100 %||
 |`energy`|number|energy|kWh||
