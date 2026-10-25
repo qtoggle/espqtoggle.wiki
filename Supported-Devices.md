@@ -19,6 +19,7 @@
 ## Powermeters
  * [[IFREEQ ZMAi 90]]
  * [[Hiking DDS238-2]]
+ * [[Hiking DTS238-7]]
 
 ## Relay Boards & Switches
  * [[Sonoff 4CH]]
